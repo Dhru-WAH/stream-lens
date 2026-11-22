@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-21T12:00:00+05:30",
- "count": 159,
+ "updatedAt": "2026-11-22T12:00:00+05:30",
+ "count": 158,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -538,7 +538,7 @@
    "platform": "Netflix",
    "ottDate": "2026-11-20",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Comedy",
     "Family"
@@ -663,7 +663,7 @@
    "platform": "Sun NXT",
    "ottDate": "2026-11-20",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-09-25",
    "genres": [
     "Comedy",
@@ -687,7 +687,7 @@
    "platform": "ZEE5",
    "ottDate": "2026-11-20",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Drama",
     "Coming-of-age"
@@ -746,7 +746,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-11-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Biography",
     "Sports",
@@ -770,7 +770,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-11-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Comedy",
     "Drama"
@@ -4936,40 +4936,6 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/boKxdR9tgXfkazf6yWgiDdleBy0.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/cb4b4K3E2jBGaSjkuIkZHJHmoWG.jpg"
-  },
-  {
-   "id": "pallichattambi-2026",
-   "title": "Pallichattambi",
-   "year": 2026,
-   "lang": "ml",
-   "kind": "movie",
-   "platform": "SonyLIV",
-   "ottDate": "2026-07-24",
-   "dateConfirmed": true,
-   "status": "streaming",
-   "theatricalDate": "2026-04-15",
-   "genres": [
-    "Action",
-    "Drama"
-   ],
-   "cast": "Tovino Thomas, Kayadu Lohar, Vijayaraghavan, Siddique, Baburaj, Prithviraj Sukumaran (cameo)",
-   "director": "Dijo Jose Antony",
-   "synopsis": "A period action drama set in 1950s Kerala that builds its political story around a revenge plot.",
-   "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/malayalam-ott-releases-this-week-july-20-26-pallichattambi-secret-of-kalinga-sonyliv-sunnxt-manoramamax-tovino-thomas",
-   "imdb": 5.8,
-   "imdbVotes": "4K",
-   "ratingSource": "https://www.justwatch.com/in/movie/pallichattambi",
-   "reception": "Mixed",
-   "boxOffice": "~₹18.5 cr worldwide (13 days)",
-   "money": "INR",
-   "budgetAmt": 45,
-   "grossAmt": 18.5,
-   "budgetNote": "Reported ₹45 cr budget; underwhelming run",
-   "budgetSource": "https://www.newsbytesapp.com/news/entertainment/thomass-pallichattambi-earns-rs82cr-opening-during-vishu-despite-rs45cr-budget/tldr",
-   "tmdbId": 959894,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/kT8sH49Yhn4QBzNJvrL0wUglE06.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/kAJK8Kp6oPYb3T2gIHfp2SNitJ.jpg"
   }
  ]
 }
