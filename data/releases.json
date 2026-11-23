@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-22T12:00:00+05:30",
- "count": 158,
+ "updatedAt": "2026-11-23T12:00:00+05:30",
+ "count": 160,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -81,43 +81,6 @@
    "source": "https://www.hollywoodreporterindia.com/features/insight/anil-kapoor-vijay-varma-headline-hansal-mehtas-new-series-family-business"
   },
   {
-   "id": "drishyam-the-conclusion-2026",
-   "title": "Drishyam: The Conclusion",
-   "year": 2026,
-   "lang": "hi",
-   "kind": "movie",
-   "platform": "Netflix",
-   "dateConfirmed": false,
-   "status": "upcoming",
-   "theatricalDate": "2026-10-02",
-   "genres": [
-    "Crime",
-    "Thriller",
-    "Drama"
-   ],
-   "cast": "Ajay Devgn, Tabu, Shriya Saran",
-   "director": "Abhishek Pathak",
-   "synopsis": "Vijay Salgaonkar faces a final reckoning over the case that has followed his family for years.",
-   "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/drishyam-3-ott-release-ajay-devgn-film-stream-netflix-box-office-collection-story-and-plot-tabu-shriya-saran-rajat-kapoor",
-   "imdb": 7.7,
-   "imdbVotes": "7.3K",
-   "ratingSource": "https://www.justwatch.com/in/movie/drishyam-the-conclusion",
-   "reception": "Positive",
-   "criticScore": "Bollywood Hungama 4.5/5",
-   "verdict": "Blockbuster",
-   "verdictSource": "https://www.koimoi.com/box-office/drishyam-3-box-office-collection-day-20-ajay-devgn-starrer-becomes-3rd-bollywood-film-of-2026-to-enjoy-250-crore-roi/",
-   "boxOffice": "₹575 cr worldwide (still running)",
-   "money": "INR",
-   "budgetAmt": 110,
-   "grossAmt": 575,
-   "budgetNote": "₹110 cr reported (Koimoi, 'reportedly'); still running",
-   "budgetSource": "https://www.koimoi.com/box-office/drishyam-3-box-office-ajay-devgns-franchise-hits-300-return-on-investment-decoding-budgets-collection-net-profits-of-all-parts/",
-   "tmdbId": 1269325,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nq73eRdEooripf3k0XHLtX14zyC.jpg"
-  },
-  {
    "id": "cocoons-2026",
    "title": "Cocoons",
    "year": 2026,
@@ -195,6 +158,33 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg"
+  },
+  {
+   "id": "mookuthi-amman-2-2026",
+   "title": "Mookuthi Amman 2",
+   "year": 2026,
+   "lang": "ta",
+   "kind": "movie",
+   "platform": "JioHotstar",
+   "ottDate": null,
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-06",
+   "genres": [
+    "Fantasy",
+    "Comedy"
+   ],
+   "cast": "Nayanthara, Regina Cassandra",
+   "director": "Sundar C",
+   "dubs": [
+    "te"
+   ],
+   "synopsis": "Sequel to the devotional fantasy comedy, with Nayanthara returning as the goddess Mookuthi Amman.",
+   "source": "https://www.newsbytesapp.com/news/entertainment/mookuthi-amman-2-opens-nov-6-with-ott-deal-undisclosed/tldr",
+   "tmdbId": 1327835,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
@@ -408,6 +398,44 @@
    "status": "upcoming",
    "theatricalDate": null,
    "source": "https://www.123telugu.com/mnews/latest-telugu-movie-theatrical-and-ott-release-dates-list.html"
+  },
+  {
+   "id": "drishyam-the-conclusion-2026",
+   "title": "Drishyam: The Conclusion",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-11-27",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": "2026-10-02",
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Drama"
+   ],
+   "cast": "Ajay Devgn, Tabu, Shriya Saran",
+   "director": "Abhishek Pathak",
+   "synopsis": "Vijay Salgaonkar faces a final reckoning over the case that has followed his family for years.",
+   "source": "https://www.dnaindia.com/bollywood/report-drishyam-3-ott-release-date-when-and-where-to-watch-ajay-devgn-jaideep-ahlawat-starrer-blockbuster-thriller-3224436",
+   "imdb": 7.7,
+   "imdbVotes": "7.3K",
+   "ratingSource": "https://www.justwatch.com/in/movie/drishyam-the-conclusion",
+   "reception": "Positive",
+   "criticScore": "Bollywood Hungama 4.5/5",
+   "verdict": "Blockbuster",
+   "verdictSource": "https://www.koimoi.com/box-office/drishyam-3-box-office-collection-day-20-ajay-devgn-starrer-becomes-3rd-bollywood-film-of-2026-to-enjoy-250-crore-roi/",
+   "boxOffice": "₹589 cr worldwide (final, ~52-day run)",
+   "money": "INR",
+   "budgetAmt": 110,
+   "grossAmt": 589,
+   "budgetNote": "₹110 cr reported (Koimoi, 'reportedly')",
+   "budgetSource": "https://www.koimoi.com/box-office/drishyam-3-box-office-ajay-devgns-franchise-hits-300-return-on-investment-decoding-budgets-collection-net-profits-of-all-parts/",
+   "tmdbId": 1269325,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/nq73eRdEooripf3k0XHLtX14zyC.jpg"
   },
   {
    "id": "hanuman-ansh-2026",
@@ -698,6 +726,35 @@
    "tmdbId": 342646,
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/3RdK0k5nbh0PHQeX2A54Fcf3Wm1.jpg"
+  },
+  {
+   "id": "mayookha-2026",
+   "title": "Mayookha",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": "2026-11-20",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-10-09",
+   "genres": [
+    "Thriller",
+    "Mystery"
+   ],
+   "cast": "Payal Chengappa",
+   "director": "Shree Tej SK",
+   "dubs": [
+    "ta",
+    "kn",
+    "hi"
+   ],
+   "synopsis": "An A-rated psychological mystery thriller that premiered on Prime Video after its theatrical run, with other-language versions following on November 23.",
+   "source": "https://www.sakshipost.com/news/entertainment/mayookha-ott-release-rated-telugu-psychological-thriller-arrives-amazon-prime",
+   "tmdbId": 1620668,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg"
   },
   {
    "id": "cult-2026",
