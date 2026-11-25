@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-24T12:00:00+05:30",
- "count": 162,
+ "updatedAt": "2026-11-25T12:00:00+05:30",
+ "count": 164,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -311,6 +311,29 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg"
   },
   {
+   "id": "dalimb-2026",
+   "title": "Dalimb",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Thriller",
+    "Psychological"
+   ],
+   "cast": "Jitendra Kumar, Priya Bapat, Kshitish Date",
+   "director": "Priya Aven",
+   "synopsis": "A father searching for his missing child uncovers unsettling secrets behind the disappearance.",
+   "source": "https://filmibeat.com/top-listing/dalimb-ott-release-when-and-where-to-watch-jitendra-kumars-upcoming-psychological-thriller-online--9396.html",
+   "tmdbId": 1645554,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg"
+  },
+  {
    "id": "panchayat-season-5-2026",
    "title": "Panchayat Season 5",
    "year": 2026,
@@ -543,6 +566,80 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/e9Yc4pvsMFh8mmfpEGpmI1PMm1R.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/lqE6OluU5yliQRH6bnEsXZT94O7.jpg"
+  },
+  {
+   "id": "spider-man-brand-new-day-2026",
+   "title": "Spider-Man: Brand New Day",
+   "year": 2026,
+   "lang": "en",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-11-26",
+   "dateConfirmed": false,
+   "status": "streaming",
+   "theatricalDate": "2026-07-30",
+   "genres": [
+    "Action",
+    "Superhero",
+    "Adventure"
+   ],
+   "cast": "Tom Holland, Zendaya, Sadie Sink, Jon Bernthal, Mark Ruffalo",
+   "director": "Destin Daniel Cretton",
+   "dubs": [
+    "hi",
+    "te",
+    "ta",
+    "ml",
+    "kn"
+   ],
+   "synopsis": "Living alone now that the world has forgotten Peter Parker, Spider-Man takes on a new wave of threats in New York.",
+   "source": "https://thedailyjagran.com/entertainment/ott/ott-releases-this-week-november-23-to-29-watch-drishyam-3-hanuman-ansh-spider-man-and-others-on-netflix-prime-video-jiohotstar-10337440",
+   "imdb": 7.9,
+   "imdbVotes": "363K",
+   "ratingSource": "https://www.justwatch.com/in/movie/spider-man-brand-new-day",
+   "reception": "Positive",
+   "criticScore": "Rotten Tomatoes 90%",
+   "verdict": "All Time Blockbuster",
+   "verdictSource": "https://www.boxofficemojo.com/release/rl2299756545/",
+   "boxOffice": "$2.517B worldwide",
+   "money": "USD",
+   "budgetAmt": 225,
+   "grossAmt": 2517,
+   "tmdbId": 969681,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+  },
+  {
+   "id": "supergirl-2026",
+   "title": "Supergirl",
+   "year": 2026,
+   "lang": "en",
+   "kind": "movie",
+   "platform": "JioHotstar",
+   "ottDate": "2026-11-26",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-06-26",
+   "genres": [
+    "Action",
+    "Superhero"
+   ],
+   "cast": "Milly Alcock",
+   "synopsis": "DC Studios' Kara Zor-El steps out of her cousin Superman's shadow in her own big-screen adventure.",
+   "source": "https://thedailyjagran.com/entertainment/ott/ott-releases-this-week-november-23-to-29-watch-drishyam-3-hanuman-ansh-spider-man-and-others-on-netflix-prime-video-jiohotstar-10337440",
+   "verdict": "Disaster",
+   "verdictSource": "https://www.comingsoon.net/?p=2172235",
+   "boxOffice": "$125.9M worldwide",
+   "money": "USD",
+   "budgetAmt": 170,
+   "grossAmt": 125.9,
+   "budgetNote": "~$170M production budget reported",
+   "budgetSource": "https://tribune.com.pk/story/2622392/supergirl-ends-theatrical-run-as-lowest-grossing-dc-film-while-james-gunn-offers-perspective",
+   "tmdbId": 1081003,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/heZQmyNvkH236ha2M3JckdUQQqb.jpg"
   },
   {
    "id": "the-mosquito-bowl-2026",
@@ -2945,45 +3042,6 @@
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg"
-  },
-  {
-   "id": "spider-man-brand-new-day-2026",
-   "title": "Spider-Man: Brand New Day",
-   "year": 2026,
-   "lang": "en",
-   "kind": "movie",
-   "platform": "Prime Video (Rent)",
-   "ottDate": "2026-10-06",
-   "dateConfirmed": true,
-   "status": "streaming",
-   "theatricalDate": "2026-07-30",
-   "genres": [
-    "Action",
-    "Superhero",
-    "Adventure"
-   ],
-   "cast": "Tom Holland, Zendaya, Sadie Sink, Jon Bernthal, Mark Ruffalo",
-   "director": "Destin Daniel Cretton",
-   "dubs": [
-    "te"
-   ],
-   "synopsis": "Living alone now that the world has forgotten Peter Parker, Spider-Man takes on a new wave of threats in New York.",
-   "source": "https://www.deccanchronicle.com/entertainment/ott/spider-man-brand-new-day-ott-release-date-when-and-where-to-watch-in-india-1993530",
-   "imdb": 7.9,
-   "imdbVotes": "363K",
-   "ratingSource": "https://www.justwatch.com/in/movie/spider-man-brand-new-day",
-   "reception": "Positive",
-   "criticScore": "Rotten Tomatoes 90%",
-   "verdict": "All Time Blockbuster",
-   "verdictSource": "https://www.boxofficemojo.com/release/rl2299756545/",
-   "boxOffice": "$2.517B worldwide",
-   "money": "USD",
-   "budgetAmt": 225,
-   "grossAmt": 2517,
-   "tmdbId": 969681,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
   },
   {
    "id": "pooja-meri-jaan-2026",
