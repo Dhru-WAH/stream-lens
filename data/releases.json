@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-25T12:00:00+05:30",
- "count": 164,
+ "updatedAt": "2026-11-26T12:00:00+05:30",
+ "count": 167,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -231,6 +231,34 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/fZXW2QPESgq0nls3KI8KmpN94RI.jpg"
   },
   {
+   "id": "chor-nikal-ke-bhaga-2-2026",
+   "title": "Chor Nikal Ke Bhaga 2",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-12-17",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Crime",
+    "Thriller",
+    "Action"
+   ],
+   "cast": "Yami Gautam Dhar, Sunny Kaushal, Sharad Kelkar, Shreya Chaudhry",
+   "director": "Ajay Singh",
+   "synopsis": "Master thief Neha, cornered by vengeful enemies, plans a heist aboard a cruise ship to steal a royal crown.",
+   "source": "https://www.netflix.com/in/title/81786740",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1417487,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/sQ5crRc9AQJaslIPqf2Hyxxu9lx.jpg"
+  },
+  {
    "id": "bad-day-2026",
    "title": "Bad Day",
    "year": 2026,
@@ -251,6 +279,27 @@
    "tmdbId": 1515392,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/5oWFImTHixV6KKGe6YftXVqBn8G.jpg"
+  },
+  {
+   "id": "dr-hassan-2026",
+   "title": "Dr. Hassan",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "series",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [],
+   "cast": "Nawazuddin Siddiqui, Dia Mirza, Faisal Rashid, Rehmat Rattan",
+   "director": null,
+   "synopsis": null,
+   "source": "https://ottweek.com/month/2026-12",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null
   },
   {
    "id": "o-saathi-re-2026",
@@ -334,6 +383,31 @@
    "poster": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg"
   },
   {
+   "id": "srimathi-2026",
+   "title": "Srimathi",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [],
+   "cast": "Nivetha Thomas, Thiruveer, Hari Teja, Goparaju Ramana",
+   "director": "Vishvak Khanderao",
+   "synopsis": null,
+   "source": "https://ottweek.com/week/2026-11-30",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1737773,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/qhiTtaV29vfqfWP3PIo4pQkXmL3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/dWke9b0JlaI64h980lZcxNgNJp8.jpg"
+  },
+  {
    "id": "panchayat-season-5-2026",
    "title": "Panchayat Season 5",
    "year": 2026,
@@ -400,7 +474,7 @@
    "lang": "te",
    "kind": "movie",
    "platform": "Netflix",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-10-30",
    "genres": [
@@ -411,7 +485,7 @@
    "cast": "Venkatesh Daggubati, Srinidhi Shetty, Nara Rohith, Nivetha Pethuraj, Rao Ramesh",
    "director": "Trivikram Srinivas",
    "synopsis": "Venkatesh and Trivikram team up for a family entertainer with a crime twist.",
-   "source": "https://tmv.in/article/venkateshs-aadarsha-kutumbam-to-stream-on-netflix-from-november-27-in-five-languages",
+   "source": "https://www.123telugu.com/mnews/aadarsha-kutumbam-ott-release-venkatesh-trivikrams-film-locks-streaming-date-prp.html",
    "boxOffice": "₹73.8 cr worldwide (still running)",
    "money": "INR",
    "grossAmt": 73.81,
@@ -549,10 +623,10 @@
    "lang": "te",
    "kind": "movie",
    "platform": "Prime Video",
-   "ottDate": "2026-11-27",
-   "dateConfirmed": false,
-   "status": "upcoming",
-   "theatricalDate": null,
+   "ottDate": "2026-11-26",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-10-17",
    "genres": [
     "Biography",
     "Drama",
@@ -561,11 +635,17 @@
    "cast": "Anandhi, Rag Mayur, Naresh, Raasi",
    "director": "Gowri Naidu Jammu",
    "synopsis": "A filmmaker digs into the forgotten life of Burra Katha artist Reddy Vijayalakshmi, known as Garividi Lakshmi.",
-   "source": "https://www.pinkvilla.com/entertainment/south/6-south-ott-releases-to-watch-this-week-venkatesh-daggubatis-ak-47-to-sathyameva-1406597",
+   "source": "https://www.primevideo.com/detail/0HO94I0AOI0XWNSDT4ECJW33GP",
    "tmdbId": 1555847,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/e9Yc4pvsMFh8mmfpEGpmI1PMm1R.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/lqE6OluU5yliQRH6bnEsXZT94O7.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/lqE6OluU5yliQRH6bnEsXZT94O7.jpg",
+   "dubs": [
+    "hi",
+    "ta",
+    "kn",
+    "ml"
+   ]
   },
   {
    "id": "spider-man-brand-new-day-2026",
