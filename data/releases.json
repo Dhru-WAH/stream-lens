@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-26T12:00:00+05:30",
- "count": 167,
+ "updatedAt": "2026-11-27T12:00:00+05:30",
+ "count": 169,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -128,7 +128,12 @@
    "tmdbId": 656908,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+   "imdb": 8.7,
+   "imdbVotes": "8.9K",
+   "ratingSource": "https://www.sacnilk.com/news/ramayana-ratings-on-imdb-bookmyshow-rotten-tomatoes-and-sacnilk-indicates-blockbuster-box-office-run",
+   "reception": "Positive",
+   "criticScore": "Bollywood Hungama 5/5"
   },
   {
    "id": "mookuthi-amman-2-2026",
@@ -475,7 +480,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-10-30",
    "genres": [
     "Family",
@@ -501,7 +506,9 @@
     "kn",
     "ml",
     "hi"
-   ]
+   ],
+   "reception": "Mixed",
+   "criticScore": "Gulte 2.5/5"
   },
   {
    "id": "drishyam-the-conclusion-2026",
@@ -512,7 +519,7 @@
    "platform": "Netflix",
    "ottDate": "2026-11-27",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-10-02",
    "genres": [
     "Crime",
@@ -550,7 +557,7 @@
    "platform": "SonyLIV",
    "ottDate": "2026-11-27",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-08-07",
    "genres": [
     "Biography",
@@ -558,9 +565,14 @@
    ],
    "cast": "Shobhinaw Satyaa, Chandan K Anand, Purnima Tiwari, Anil Rastogi, Gulshan Pandey",
    "director": "Vishal Chaturvedi",
-   "dubs": [],
+   "dubs": [
+    "te",
+    "ta",
+    "kn",
+    "ml"
+   ],
    "synopsis": "A devotional biopic tracing how Lakshmi Narayan Sharma became the spiritual guru Neem Karoli Baba.",
-   "source": "https://www.sacnilk.com/news/hanuman-ansh-ott-release-date-when-and-where-to-watch-vishal-chaturvedis-devotional-drama",
+   "source": "https://hyderabadmail.com/hanuman-ansh-netflix-telugu-ott-release-november-29/",
    "imdb": null,
    "imdbVotes": null,
    "ratingSource": null,
@@ -592,7 +604,7 @@
    "platform": "JioHotstar",
    "ottDate": "2026-11-27",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Political",
@@ -645,7 +657,9 @@
     "ta",
     "kn",
     "ml"
-   ]
+   ],
+   "reception": "Mixed",
+   "criticScore": "Gulte 2.25/5"
   },
   {
    "id": "spider-man-brand-new-day-2026",
@@ -655,7 +669,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-11-26",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "streaming",
    "theatricalDate": "2026-07-30",
    "genres": [
@@ -673,7 +687,7 @@
     "kn"
    ],
    "synopsis": "Living alone now that the world has forgotten Peter Parker, Spider-Man takes on a new wave of threats in New York.",
-   "source": "https://thedailyjagran.com/entertainment/ott/ott-releases-this-week-november-23-to-29-watch-drishyam-3-hanuman-ansh-spider-man-and-others-on-netflix-prime-video-jiohotstar-10337440",
+   "source": "https://www.telugu360.com/ott-options-for-november-last-weekend-2026/",
    "imdb": 7.9,
    "imdbVotes": "363K",
    "ratingSource": "https://www.justwatch.com/in/movie/spider-man-brand-new-day",
@@ -699,7 +713,7 @@
    "platform": "JioHotstar",
    "ottDate": "2026-11-26",
    "dateConfirmed": false,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-06-26",
    "genres": [
     "Action",
@@ -730,7 +744,7 @@
    "platform": "Netflix",
    "ottDate": "2026-11-25",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "War",
     "Sports",
@@ -754,7 +768,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-11-25",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Sci-Fi"
    ],
@@ -995,6 +1009,67 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg"
+  },
+  {
+   "id": "almost-arjun-2026",
+   "title": "Almost Arjun",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "ETV Win",
+   "ottDate": "2026-11-20",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": null,
+   "genres": [
+    "Sci-Fi",
+    "Romance",
+    "Comedy"
+   ],
+   "cast": null,
+   "director": "Chetana Priyanka Somavarapu",
+   "dubs": [],
+   "synopsis": "A 37-minute Telugu sci-fi romantic comedy made directly for ETV Win.",
+   "source": "https://blog.reelgood.com/how-to-watch-almost-arjun-outside-india",
+   "imdb": null,
+   "imdbVotes": null,
+   "ratingSource": null,
+   "bms": null,
+   "bmsVotes": null,
+   "reception": null,
+   "criticScore": null,
+   "verdict": null,
+   "verdictSource": null
+  },
+  {
+   "id": "rechipodam-brother-2022",
+   "title": "Rechipodam Brother",
+   "year": 2022,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "ETV Win",
+   "ottDate": "2026-11-20",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2022-07-28",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "cast": "Atul Kulkarni, Dipali Sharma, Indraja, Ajay Ghosh",
+   "director": "A.K. Jampanna",
+   "dubs": [],
+   "synopsis": "A 2022 Telugu action thriller that reached streaming on ETV Win four years after its cinema release.",
+   "source": "https://www.sacnilk.com/ott-movie-releases",
+   "imdb": null,
+   "imdbVotes": null,
+   "ratingSource": null,
+   "bms": null,
+   "bmsVotes": null,
+   "reception": null,
+   "criticScore": null,
+   "verdict": null,
+   "verdictSource": null
   },
   {
    "id": "cult-2026",
