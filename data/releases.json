@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-27T12:00:00+05:30",
- "count": 169,
+ "updatedAt": "2026-11-30T12:00:00+05:30",
+ "count": 172,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -307,6 +307,29 @@
    "breakEvenAmt": null
   },
   {
+   "id": "rayavalasa-2026",
+   "title": "Rayavalasa",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Drama"
+   ],
+   "cast": "Karthik Jayanthi, Sreesha Nulu, Jayaprakash, Anitha Chowdary",
+   "director": "Radhika Jayanthi",
+   "synopsis": "A kind village youth and the president's daughter, back to open a school, get caught in village politics.",
+   "source": "https://ottweek.com/week/2026-12-07",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null
+  },
+  {
    "id": "o-saathi-re-2026",
    "title": "O Saathi Re",
    "year": 2026,
@@ -395,14 +418,17 @@
    "kind": "movie",
    "platform": "ZEE5",
    "ottDate": "2026-12-04",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": null,
-   "genres": [],
+   "genres": [
+    "Family",
+    "Drama"
+   ],
    "cast": "Nivetha Thomas, Thiruveer, Hari Teja, Goparaju Ramana",
    "director": "Vishvak Khanderao",
    "synopsis": null,
-   "source": "https://ottweek.com/week/2026-11-30",
+   "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others.html",
    "verdict": null,
    "budgetAmt": null,
    "grossAmt": null,
@@ -411,6 +437,69 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/qhiTtaV29vfqfWP3PIo4pQkXmL3.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/dWke9b0JlaI64h980lZcxNgNJp8.jpg"
+  },
+  {
+   "id": "summer-holidays-2026",
+   "title": "Summer Holidays",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "SonyLIV",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-06",
+   "genres": [
+    "Family",
+    "Drama"
+   ],
+   "cast": "Rohan Roy Gunti, Arun Dev, Jayasudha, Rajeev Kanakala, Harsha Vardhan",
+   "director": "Srikar Nayan",
+   "synopsis": "In the summer of 2000, a city boy visiting a Godavari village befriends a poor local boy.",
+   "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others.html",
+   "reception": "Mixed",
+   "criticScore": "Gulte 2.5/5",
+   "ratingSource": "https://www.gulte.com/moviereviews/440064/summer-holidays-movie-review",
+   "boxOffice": "₹1.02 cr worldwide (7 days)",
+   "money": "INR",
+   "grossAmt": 1.02,
+   "verdict": null,
+   "verdictSource": "https://www.sacnilk.com/movie/Summer_Holidays_2026",
+   "budgetAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1803837,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg"
+  },
+  {
+   "id": "secret-soldier-2026",
+   "title": "Secret Soldier",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "SonyLIV",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-09-18",
+   "genres": [
+    "Action",
+    "Thriller"
+   ],
+   "cast": "Surya Srinivas, Nihal Kodhaty, Kamal Kamaraju, Harshitha Rao, Sreesha Nulu",
+   "director": "Akki Viswanadha Reddy",
+   "synopsis": "A would-be soldier branded a terrorist and his friend get tangled up in the theft of defence secrets.",
+   "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others.html",
+   "reception": "Positive",
+   "criticScore": "The Hans India 3/5",
+   "ratingSource": "https://www.thehansindia.com/cinema/tollywood/secret-soldier-review-a-gripping-spy-thriller-with-a-realistic-touch-1123140",
+   "boxOffice": "₹0.39 cr worldwide (14 days)",
+   "money": "INR",
+   "grossAmt": 0.39,
+   "verdict": null,
+   "verdictSource": "https://www.sacnilk.com/movie/Secret_Soldier_2026",
+   "budgetAmt": null,
+   "breakEvenAmt": null
   },
   {
    "id": "panchayat-season-5-2026",
@@ -434,6 +523,34 @@
    "poster": "https://image.tmdb.org/t/p/w500/8ivTX5q2otqXvH815BcOhxVkTPW.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
    "ottDate": "2026-12-03"
+  },
+  {
+   "id": "pride-and-prejudice-2026",
+   "title": "Pride and Prejudice",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "Netflix",
+   "ottDate": "2026-12-03",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "cast": "Emma Corrin, Jack Lowden, Olivia Colman",
+   "director": "Dolly Alderton (creator)",
+   "synopsis": "A new limited-series adaptation of Jane Austen's novel about Elizabeth Bennet and Mr Darcy.",
+   "source": "https://ottweek.com/week/2026-11-30",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 288672,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
   },
   {
    "id": "the-man-with-the-bag-2026",
@@ -467,10 +584,11 @@
    "kind": "series",
    "platform": "ETV Win",
    "ottDate": "2026-11-30",
-   "dateConfirmed": false,
-   "status": "upcoming",
+   "dateConfirmed": true,
+   "status": "streaming",
    "theatricalDate": null,
-   "source": "https://www.123telugu.com/mnews/latest-telugu-movie-theatrical-and-ott-release-dates-list.html"
+   "source": "https://x.com/etvwin/status/2122294459245515149",
+   "synopsis": "Four friends share a home in Melbourne and the ups and downs of life abroad."
   },
   {
    "id": "aadarsha-kutumbam-house-no-47-2026",
@@ -5232,43 +5350,6 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg"
-  },
-  {
-   "id": "balan-the-boy-2026",
-   "title": "Balan: The Boy",
-   "year": 2026,
-   "lang": "ml",
-   "kind": "movie",
-   "platform": "ZEE5",
-   "ottDate": "2026-07-31",
-   "dateConfirmed": true,
-   "status": "streaming",
-   "theatricalDate": "2026-06-19",
-   "genres": [
-    "Drama",
-    "Thriller",
-    "Mystery"
-   ],
-   "cast": "Adhisheshan K.R., Farzana Palathingal, Muhammed Zinaan, Jean Paul Lal, Girish AD, Tovino Thomas (cameo)",
-   "director": "Chidambaram",
-   "dubs": [
-    "ta",
-    "te",
-    "kn"
-   ],
-   "synopsis": "A psychological drama about a mother and her young son trying to escape a traumatic past.",
-   "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/malayalam-ott-releases-this-week-july-27-aug-2-balan-the-boy-paithalattam-gatta-kusthi-2-zee5-netflix-jiohotstar-sun-nxt-ramya-krishnan-yogi-babu",
-   "imdb": 8,
-   "imdbVotes": "6.6K",
-   "ratingSource": "https://www.justwatch.com/in/movie/balan-the-boy",
-   "reception": "Positive",
-   "money": "INR",
-   "budgetNote": "Estimated ₹18–22 cr; ~₹24 cr worldwide by day 9",
-   "budgetSource": "https://www.theweek.in/news/entertainment/2026/06/28/word-of-mouth-boosts-balan-the-boy-box-office.html",
-   "tmdbId": 1410937,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/boKxdR9tgXfkazf6yWgiDdleBy0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/cb4b4K3E2jBGaSjkuIkZHJHmoWG.jpg"
   }
  ]
 }
