@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-11-30T12:00:00+05:30",
- "count": 172,
+ "updatedAt": "2026-12-01T12:00:00+05:30",
+ "count": 174,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -161,6 +161,48 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg"
+  },
+  {
+   "id": "aakasamlo-oka-tara-2026",
+   "title": "Aakasamlo Oka Tara",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": null,
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-20",
+   "genres": [
+    "Sci-Fi",
+    "Drama"
+   ],
+   "cast": "Dulquer Salmaan, Satvika Veeravalli, Shruti Haasan, Ruhani Sharma",
+   "director": "Pavan Sadineni",
+   "dubs": [
+    "hi",
+    "ta",
+    "ml",
+    "kn"
+   ],
+   "synopsis": "A village mechanic stands behind his young wife's dream of becoming an astronaut.",
+   "source": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "reception": "Positive",
+   "criticScore": "Times of India 3.5/5",
+   "ratingSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "verdict": null,
+   "verdictSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "boxOffice": "₹64.33 cr worldwide (est., 10 days, still running)",
+   "money": "INR",
+   "budgetAmt": 60,
+   "grossAmt": 64.33,
+   "breakEvenAmt": null,
+   "budgetNote": "₹60 cr reported",
+   "budgetSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "tmdbId": 1322273,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/lf616T7nIdAW5SCJCsySB1napfU.jpg"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
@@ -477,9 +519,9 @@
    "year": 2026,
    "lang": "te",
    "kind": "movie",
-   "platform": "SonyLIV",
+   "platform": "Sun NXT",
    "ottDate": "2026-12-04",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-09-18",
    "genres": [
@@ -489,7 +531,7 @@
    "cast": "Surya Srinivas, Nihal Kodhaty, Kamal Kamaraju, Harshitha Rao, Sreesha Nulu",
    "director": "Akki Viswanadha Reddy",
    "synopsis": "A would-be soldier branded a terrorist and his friend get tangled up in the theft of defence secrets.",
-   "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others.html",
+   "source": "https://www.123telugu.com/mnews/telugu-spy-action-thriller-secret-soldier-locks-its-ott-release-date-hk.html",
    "reception": "Positive",
    "criticScore": "The Hans India 3/5",
    "ratingSource": "https://www.thehansindia.com/cinema/tollywood/secret-soldier-review-a-gripping-spy-thriller-with-a-realistic-touch-1123140",
@@ -500,6 +542,34 @@
    "verdictSource": "https://www.sacnilk.com/movie/Secret_Soldier_2026",
    "budgetAmt": null,
    "breakEvenAmt": null
+  },
+  {
+   "id": "sarvagunn-sampann-2026",
+   "title": "Sarvagunn Sampann",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "cast": "Vaani Kapoor, Ishwak Singh",
+   "director": "Sonali Rattan Deshmukh",
+   "synopsis": "In a 1990s small town, a young woman's marriage prospects suffer because she looks like a famous adult-film star.",
+   "source": "https://ottweek.com/month/2026-12",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1436192,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/oivNoB5LjaWBLZXjRuqOHKHJU6y.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/4NuTkyRvcKtDuoYTnQ9UDaO7AU4.jpg"
   },
   {
    "id": "panchayat-season-5-2026",
@@ -588,7 +658,11 @@
    "status": "streaming",
    "theatricalDate": null,
    "source": "https://x.com/etvwin/status/2122294459245515149",
-   "synopsis": "Four friends share a home in Melbourne and the ups and downs of life abroad."
+   "synopsis": "Four friends share a home in Melbourne and the ups and downs of life abroad.",
+   "tmdbId": 344186,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/3lRnx2U4pQM7aC1VBw24rExucGn.jpg"
   },
   {
    "id": "aadarsha-kutumbam-house-no-47-2026",
