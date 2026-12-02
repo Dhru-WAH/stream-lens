@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-01T12:00:00+05:30",
- "count": 174,
+ "updatedAt": "2026-12-02T12:00:00+05:30",
+ "count": 175,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -253,6 +253,32 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg"
   },
   {
+   "id": "megaverse-2026",
+   "title": "Megaverse",
+   "year": 2026,
+   "lang": "te",
+   "kind": "series",
+   "platform": "Netflix",
+   "ottDate": "2026-12-18",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Talk Show"
+   ],
+   "cast": "Chiranjeevi",
+   "director": null,
+   "synopsis": "Megastar Chiranjeevi hosts a celebrity talk show for Netflix.",
+   "source": "https://www.123telugu.com/mnews/megaverse-netflix-reveals-the-premiere-date-for-megastar-chiranjeevis-talk-show-prp.html",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 340391,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg"
+  },
+  {
    "id": "call-me-bae-season-2-2026",
    "title": "Call Me Bae Season 2",
    "year": 2026,
@@ -346,7 +372,11 @@
    "verdict": null,
    "budgetAmt": null,
    "grossAmt": null,
-   "breakEvenAmt": null
+   "breakEvenAmt": null,
+   "tmdbId": 283356,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/1itkQt5zUclSi1lagsY9O7TfgYw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/en8xIbQc89t443a2ltale3pWfkC.jpg"
   },
   {
    "id": "rayavalasa-2026",
@@ -406,7 +436,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-12-04",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-11-06",
    "genres": [
@@ -416,13 +446,16 @@
    "cast": "Suriya, Nazriya Nazim, Naslen, Lal, Anandraj",
    "director": "Jithu Madhavan",
    "dubs": [
-    "te"
+    "te",
+    "hi",
+    "ml",
+    "kn"
    ],
    "synopsis": "A police officer is pulled back into an unfinished case from his past when new murders echo it.",
-   "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/scene-ott-release-date-when-and-where-to-watch-suriya-nazriya-and-naslen-tamil-film-online-netflix",
-   "boxOffice": "₹259.45 cr worldwide (14 days, still running)",
+   "source": "https://www.123telugu.com/mnews/scene-ott-release-date-confirmed-film-to-stream-in-five-languages-hk.html",
+   "boxOffice": "₹300+ cr worldwide (25 days)",
    "money": "INR",
-   "grossAmt": 259.45,
+   "grossAmt": 300,
    "verdictSource": "https://www.sacnilk.com/movie/Scene_2026",
    "tmdbId": 1402181,
    "tmdbType": "movie",
