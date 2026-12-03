@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-02T12:00:00+05:30",
- "count": 175,
+ "updatedAt": "2026-12-03T12:00:00+05:30",
+ "count": 176,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -361,14 +361,14 @@
    "kind": "series",
    "platform": "JioHotstar",
    "ottDate": "2026-12-11",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": null,
    "genres": [],
    "cast": "Nawazuddin Siddiqui, Dia Mirza, Faisal Rashid, Rehmat Rattan",
    "director": null,
    "synopsis": null,
-   "source": "https://ottweek.com/month/2026-12",
+   "source": "https://www.hollywoodreporterindia.com/features/insight/nawazuddin-siddiquis-dr-hassan-indian-take-on-house-md-gets-teaser-and-premiere-date",
    "verdict": null,
    "budgetAmt": null,
    "grossAmt": null,
@@ -521,7 +521,7 @@
    "kind": "movie",
    "platform": "SonyLIV",
    "ottDate": "2026-12-04",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-11-06",
    "genres": [
@@ -531,7 +531,7 @@
    "cast": "Rohan Roy Gunti, Arun Dev, Jayasudha, Rajeev Kanakala, Harsha Vardhan",
    "director": "Srikar Nayan",
    "synopsis": "In the summer of 2000, a city boy visiting a Godavari village befriends a poor local boy.",
-   "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-30-to-dec-6-what-to-watch-this-week-on-netflix-prime-video-and-others.html",
+   "source": "https://www.123telugu.com/mnews/summer-holidays-ott-release-telugu-family-drama-locks-streaming-date-prp.html",
    "reception": "Mixed",
    "criticScore": "Gulte 2.5/5",
    "ratingSource": "https://www.gulte.com/moviereviews/440064/summer-holidays-movie-review",
@@ -544,7 +544,13 @@
    "breakEvenAmt": null,
    "tmdbId": 1803837,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/hUeIDfVjwiTKUOVHE95IoTd04bh.jpg",
+   "dubs": [
+    "ta",
+    "hi",
+    "kn",
+    "ml"
+   ]
   },
   {
    "id": "secret-soldier-2026",
@@ -574,7 +580,11 @@
    "verdict": null,
    "verdictSource": "https://www.sacnilk.com/movie/Secret_Soldier_2026",
    "budgetAmt": null,
-   "breakEvenAmt": null
+   "breakEvenAmt": null,
+   "tmdbId": 1772558,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/5TxV3jkw5ILJMuyR7APFV39iOiF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zdavSi4tbEiWiWP5S3Sak3aykUK.jpg"
   },
   {
    "id": "sarvagunn-sampann-2026",
@@ -603,6 +613,31 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/oivNoB5LjaWBLZXjRuqOHKHJU6y.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/4NuTkyRvcKtDuoYTnQ9UDaO7AU4.jpg"
+  },
+  {
+   "id": "itllu-arjuna-2026",
+   "title": "Itllu Arjuna",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-13",
+   "genres": [
+    "Romance",
+    "Action",
+    "Thriller"
+   ],
+   "cast": "Aniesh, Anaswara Rajan",
+   "director": "Mahesh Uppala",
+   "synopsis": "A mute man trying to leave his past behind is pulled back into danger when a pen drive holding the password to a huge transaction goes missing.",
+   "source": "https://www.pinkvilla.com/entertainment/south/10-south-ott-releases-to-watch-this-week-suriya-nazriya-nazim-starrer-scene-to-aniesh-anaswara-rajans-itllu-arjuna-1406747",
+   "tmdbId": 1440539,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg"
   },
   {
    "id": "panchayat-season-5-2026",
