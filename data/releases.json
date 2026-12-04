@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-03T12:00:00+05:30",
- "count": 176,
+ "updatedAt": "2026-12-04T12:00:00+05:30",
+ "count": 177,
  "titles": [
   {
    "id": "udta-teer-2026",
@@ -134,33 +134,6 @@
    "ratingSource": "https://www.sacnilk.com/news/ramayana-ratings-on-imdb-bookmyshow-rotten-tomatoes-and-sacnilk-indicates-blockbuster-box-office-run",
    "reception": "Positive",
    "criticScore": "Bollywood Hungama 5/5"
-  },
-  {
-   "id": "mookuthi-amman-2-2026",
-   "title": "Mookuthi Amman 2",
-   "year": 2026,
-   "lang": "ta",
-   "kind": "movie",
-   "platform": "JioHotstar",
-   "ottDate": null,
-   "dateConfirmed": false,
-   "status": "upcoming",
-   "theatricalDate": "2026-11-06",
-   "genres": [
-    "Fantasy",
-    "Comedy"
-   ],
-   "cast": "Nayanthara, Regina Cassandra",
-   "director": "Sundar C",
-   "dubs": [
-    "te"
-   ],
-   "synopsis": "Sequel to the devotional fantasy comedy, with Nayanthara returning as the goddess Mookuthi Amman.",
-   "source": "https://www.newsbytesapp.com/news/entertainment/mookuthi-amman-2-opens-nov-6-with-ott-deal-undisclosed/tldr",
-   "tmdbId": 1327835,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg"
   },
   {
    "id": "aakasamlo-oka-tara-2026",
@@ -400,6 +373,44 @@
    "budgetAmt": null,
    "grossAmt": null,
    "breakEvenAmt": null
+  },
+  {
+   "id": "mookuthi-amman-2-2026",
+   "title": "Mookuthi Amman 2",
+   "year": 2026,
+   "lang": "ta",
+   "kind": "movie",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-04",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-11-06",
+   "genres": [
+    "Fantasy",
+    "Comedy"
+   ],
+   "cast": "Nayanthara, Regina Cassandra",
+   "director": "Sundar C",
+   "dubs": [
+    "te",
+    "hi",
+    "ml",
+    "kn"
+   ],
+   "synopsis": "Sequel to the devotional fantasy comedy, with Nayanthara returning as the goddess Mookuthi Amman.",
+   "source": "https://www.newsbytesapp.com/news/entertainment/star-nayantharas-mookuthi-amman-2-lands-on-jiohotstar-december-4/tldr",
+   "tmdbId": 1327835,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+   "reception": "Negative",
+   "verdict": "Flop",
+   "verdictSource": "https://www.koimoi.com/box-office/mookuthi-amman-2-mookuthi-amman-2-box-office-closing-collection-nayanthara-starrer-concludes-its-run-with-a-massive-deficit-of-78box-office/",
+   "boxOffice": "₹21.54 cr India net (closing)",
+   "money": "INR",
+   "budgetAmt": 100,
+   "budgetNote": "₹100 cr reported",
+   "budgetSource": "https://www.koimoi.com/box-office/mookuthi-amman-2-mookuthi-amman-2-box-office-closing-collection-nayanthara-starrer-concludes-its-run-with-a-massive-deficit-of-78box-office/"
   },
   {
    "id": "o-saathi-re-2026",
@@ -713,6 +724,27 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/9cG28CqPloosifAz4w21i0aSOI8.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg"
+  },
+  {
+   "id": "premaku-jai-2025",
+   "title": "Premaku Jai",
+   "year": 2025,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video (Rent)",
+   "ottDate": "2026-12-01",
+   "dateConfirmed": false,
+   "status": "streaming",
+   "theatricalDate": "2025-04-11",
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "cast": "Anil Burugani, Jwalitha Ravuri",
+   "director": "Srinivas Mallam",
+   "dubs": [],
+   "synopsis": "A rural love story, said to be inspired by true events, that ends in a mystery.",
+   "source": "https://hyderabadmail.com/telugu-ott-releases-this-week-melbourne-mates-itllu-arjuna-srimathi-december-2026/"
   },
   {
    "id": "melbourne-mates-2026",
