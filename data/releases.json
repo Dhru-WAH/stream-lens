@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-05T12:00:00+05:30",
- "count": 180,
+ "updatedAt": "2026-12-06T12:00:00+05:30",
+ "count": 183,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -372,6 +372,31 @@
    "poster": "https://image.tmdb.org/t/p/w500/sQ5crRc9AQJaslIPqf2Hyxxu9lx.jpg"
   },
   {
+   "id": "unaccustomed-earth-2026",
+   "title": "Unaccustomed Earth",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "Netflix",
+   "ottDate": "2026-12-17",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "cast": "Freida Pinto, Siddharth, Indraneil Sengupta",
+   "director": "Ritesh Batra",
+   "dubs": [],
+   "synopsis": "An eight-part adaptation of Jhumpa Lahiri's stories about a Bengali American family, where two old flames meet again.",
+   "source": "https://www.outlookindia.com/art-entertainment/freida-pinto-siddharths-unaccustomed-earth-first-look-release-date",
+   "tmdbId": 289729,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg"
+  },
+  {
    "id": "bad-day-2026",
    "title": "Bad Day",
    "year": 2026,
@@ -473,6 +498,56 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg"
   },
   {
+   "id": "the-murder-of-jonbenet-ramsey-2026",
+   "title": "The Murder of JonBenét Ramsey",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "Netflix",
+   "ottDate": "2026-12-10",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "cast": "Melissa McCarthy, Clive Owen, Garrett Hedlund, Alison Pill",
+   "director": null,
+   "dubs": [],
+   "synopsis": "A limited series dramatising the 1996 killing of six-year-old JonBenét Ramsey and the investigation that split public opinion.",
+   "source": "https://www.netflix.com/tudum/articles/murder-of-jonbenet-ramsey-cast-release-date",
+   "tmdbId": 270596,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg"
+  },
+  {
+   "id": "only-murders-in-the-building-season-6-2026",
+   "title": "Only Murders in the Building Season 6",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-08",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ],
+   "cast": "Steve Martin, Martin Short, Selena Gomez",
+   "director": null,
+   "dubs": [],
+   "synopsis": "The podcasting trio take their amateur sleuthing to London for a new murder case.",
+   "source": "https://www.newsbytesapp.com/news/entertainment/only-murders-in-the-building-s06-gets-premiere-date/story",
+   "tmdbId": 107113,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg"
+  },
+  {
    "id": "mookuthi-amman-2-2026",
    "title": "Mookuthi Amman 2",
    "year": 2026,
@@ -519,7 +594,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Romance",
@@ -546,7 +621,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-06",
    "genres": [
     "Crime",
@@ -580,7 +655,7 @@
    "platform": "ZEE5",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Thriller",
@@ -634,7 +709,7 @@
    "platform": "SonyLIV",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-06",
    "genres": [
     "Family",
@@ -673,7 +748,7 @@
    "platform": "Sun NXT",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-09-18",
    "genres": [
     "Action",
@@ -707,7 +782,7 @@
    "platform": "ZEE5",
    "ottDate": "2026-12-04",
    "dateConfirmed": false,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Comedy",
@@ -735,7 +810,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-12-04",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-13",
    "genres": [
     "Romance",
@@ -759,7 +834,7 @@
    "kind": "series",
    "platform": "Prime Video",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Comedy",
     "Drama"
@@ -783,7 +858,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-03",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Drama",
@@ -811,7 +886,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-12-02",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Comedy",
     "Fantasy",
