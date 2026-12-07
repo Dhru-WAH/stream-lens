@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-06T12:00:00+05:30",
- "count": 183,
+ "updatedAt": "2026-12-07T12:00:00+05:30",
+ "count": 185,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -175,6 +175,65 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/iZohKbCpE79UcpfaieWzyk5Uu08.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg"
+  },
+  {
+   "id": "vrushakarma-2026",
+   "title": "Vrushakarma",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": null,
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-12-04",
+   "genres": [
+    "Mythology",
+    "Mystery",
+    "Horror"
+   ],
+   "cast": "Naga Chaitanya, Meenakshi Chaudhary, Jayaram, Sparsh Shrivastava",
+   "director": "Karthik Varma Dandu",
+   "synopsis": null,
+   "source": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-where-to-watch-naga-chaitanya-film-after-theatrical-run-539987.html",
+   "reception": "Mixed",
+   "criticScore": "Gulte 3/5, Deccan Chronicle 2/5, M9 2.5/5",
+   "ratingSource": "https://www.gulte.com/moviereviews/446228/vrushakarma-movie-review",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "budgetNote": "Platform reported (ZEE5), not officially announced; still in cinemas",
+   "tmdbId": 1395627,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg"
+  },
+  {
+   "id": "donga-naa-koduku-2026",
+   "title": "Donga Naa Koduku",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": null,
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-13",
+   "genres": [
+    "Crime",
+    "Comedy",
+    "Family"
+   ],
+   "cast": "Mouli Tanuj Prashanth, Sushmitha Shetty, Ali, Raghu Babu",
+   "director": "Sreenu Kambala",
+   "synopsis": "A young man's habit of stealing keeps landing his family in trouble.",
+   "source": "https://filmibeat.com/telugu/news/2026/donga-naa-koduku-ott-release-where-to-watch-mouli-tanuj-prashanth-film-after-its-theatrical-run-538361.html",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "budgetNote": "Netflix inferred from the poster logo; no official streaming date"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
