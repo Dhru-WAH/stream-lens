@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-07T12:00:00+05:30",
- "count": 185,
+ "updatedAt": "2026-12-08T12:00:00+05:30",
+ "count": 188,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -236,6 +236,65 @@
    "budgetNote": "Netflix inferred from the poster logo; no official streaming date"
   },
   {
+   "id": "modern-missamma-2026",
+   "title": "Modern Missamma",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": null,
+   "dateConfirmed": false,
+   "status": "streaming",
+   "theatricalDate": null,
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "cast": "Harsha Narra, Tanmayi Khushi",
+   "director": "Sai Baba",
+   "synopsis": null,
+   "source": "https://www.gulte.com/movienews/446561/ott-movies-web-series-this-week-30th-nov-06th-dec",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "budgetNote": "Listed by Gulte among Prime Video releases for Nov 30–Dec 6; exact streaming date not found",
+   "tmdbId": 1859873,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/1ADKeeDP3dJxEgSoNI9z55j45Nx.jpg"
+  },
+  {
+   "id": "harry-potter-2026",
+   "title": "Harry Potter",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-25",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Fantasy",
+    "Adventure"
+   ],
+   "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout",
+   "director": null,
+   "dubs": [],
+   "synopsis": "HBO's series retelling of Harry Potter and the Philosopher's Stone, streaming in India via HBO Max on JioHotstar.",
+   "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/waiting-for-hbos-harry-potter-series-heres-when-it-arrives-release-date-time-episodes-and-where-to-watch-in-india",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "budgetNote": "Two episodes on Dec 25 (1:30 PM IST), then weekly; The Week reported Dec 26",
+   "tmdbId": 224377,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
+  },
+  {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
    "title": "The Further Mis-Adventures of Cliff Booth",
    "year": 2026,
@@ -410,7 +469,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-12-17",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": null,
    "genres": [
@@ -959,6 +1018,38 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/9cG28CqPloosifAz4w21i0aSOI8.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg"
+  },
+  {
+   "id": "uttar-da-puttar-2026",
+   "title": "Uttar Da Puttar",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-02",
+   "dateConfirmed": false,
+   "status": "streaming",
+   "theatricalDate": "2026-07-24",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "cast": "Jeeveshu Ahluwalia, Nitin Arora, Annu Kapoor, Rukhsar Rehman, Brijendra Kala, Pavan Malhotra",
+   "director": "Ravinder Siwach",
+   "synopsis": null,
+   "source": "https://www.gulte.com/movienews/446561/ott-movies-web-series-this-week-30th-nov-06th-dec",
+   "verdict": null,
+   "boxOffice": "₹0.19 cr worldwide (Sacnilk)",
+   "money": "INR",
+   "grossAmt": 0.19,
+   "budgetAmt": null,
+   "breakEvenAmt": null,
+   "budgetSource": "https://sacnilk.com/tag/Uttar_Da_Puttar_2026",
+   "budgetNote": "Dec 2 date per Reelgood listing; no official JioHotstar announcement found",
+   "tmdbId": 1713420,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/gRx4Bc6GTwi8L3vq29bnciEuRgL.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/9mmubFO5AmcCcuQ6cFbBRwtwUv2.jpg"
   },
   {
    "id": "premaku-jai-2025",
