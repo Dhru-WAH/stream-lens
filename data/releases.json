@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-08T12:00:00+05:30",
- "count": 188,
+ "updatedAt": "2026-12-09T12:00:00+05:30",
+ "count": 189,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -210,32 +210,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg"
   },
   {
-   "id": "donga-naa-koduku-2026",
-   "title": "Donga Naa Koduku",
-   "year": 2026,
-   "lang": "te",
-   "kind": "movie",
-   "platform": "Netflix",
-   "ottDate": null,
-   "dateConfirmed": false,
-   "status": "upcoming",
-   "theatricalDate": "2026-11-13",
-   "genres": [
-    "Crime",
-    "Comedy",
-    "Family"
-   ],
-   "cast": "Mouli Tanuj Prashanth, Sushmitha Shetty, Ali, Raghu Babu",
-   "director": "Sreenu Kambala",
-   "synopsis": "A young man's habit of stealing keeps landing his family in trouble.",
-   "source": "https://filmibeat.com/telugu/news/2026/donga-naa-koduku-ott-release-where-to-watch-mouli-tanuj-prashanth-film-after-its-theatrical-run-538361.html",
-   "verdict": null,
-   "budgetAmt": null,
-   "grossAmt": null,
-   "breakEvenAmt": null,
-   "budgetNote": "Netflix inferred from the poster logo; no official streaming date"
-  },
-  {
    "id": "modern-missamma-2026",
    "title": "Modern Missamma",
    "year": 2026,
@@ -293,6 +267,34 @@
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
+  },
+  {
+   "id": "emily-in-paris-season-6-2026",
+   "title": "Emily in Paris Season 6",
+   "year": 2026,
+   "lang": "en",
+   "kind": "series",
+   "platform": "Netflix",
+   "ottDate": "2026-12-24",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park",
+   "director": null,
+   "synopsis": "The final season follows Emily to Greece and Monaco across ten episodes.",
+   "source": "https://www.tvline.com/2244328/emily-in-paris-season-6-release-date-netflix/",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 82596,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/A8tZ1WazaKrS1lSuzhRII86wWZy.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
@@ -601,8 +603,8 @@
    ],
    "cast": "Mouli Tanuj Prashanth, Sushmita Shetty, Ali, Raghu Babu, Rajitha",
    "director": "Sreenu Kambala",
-   "synopsis": null,
-   "source": "https://www.cinejosh.com/news/1/131696/mouli-crime-comedy-dnk-heads-to-netflix.html",
+   "synopsis": "A young man's habit of stealing keeps landing his family in trouble.",
+   "source": "https://www.123telugu.com/mnews/dnk-ott-date-locked-moulis-film-to-stream-on-netflix-in-five-languages-hk.html",
    "reception": "Mixed",
    "criticScore": "123telugu 2.5/5",
    "ratingSource": "https://www.123telugu.com/reviews/donga-naa-koduku-telugu-movie-review-and-rating.html",
@@ -613,7 +615,78 @@
    "tmdbId": 1641520,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/ycduYExZfOc2baqjNT3pUf90sQu.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/sdqt5U97QRDLMgKyn5dXfpQjrGp.jpg",
+   "dubs": [
+    "ta",
+    "hi",
+    "kn",
+    "ml"
+   ]
+  },
+  {
+   "id": "itllu-arjuna-2026",
+   "title": "Itllu Arjuna",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "JioHotstar",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-13",
+   "genres": [
+    "Romance",
+    "Action",
+    "Thriller"
+   ],
+   "cast": "Aniesh, Anaswara Rajan",
+   "director": "Mahesh Uppala",
+   "synopsis": "A mute man trying to leave his past behind is pulled back into danger when a pen drive holding the password to a huge transaction goes missing.",
+   "source": "https://www.filmibeat.com/telugu/news/2026/itllu-arjuna-ott-release-date-platform-when-where-to-watch-aniesh-anaswara-rajan-film-online-540535.html",
+   "tmdbId": 1440539,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+   "dubs": [
+    "ta",
+    "kn",
+    "ml",
+    "hi"
+   ]
+  },
+  {
+   "id": "prahaar-2026",
+   "title": "Prahaar",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-10-16",
+   "genres": [
+    "Legal",
+    "Drama"
+   ],
+   "cast": "Rajkummar Rao, Wamiqa Gabbi, Jaideep Ahlawat, Lalit Prabhakar, Sikandar Kher",
+   "director": "Avinash Arun",
+   "synopsis": "Public prosecutor Ujjwal Nikam takes on the cases from the 1993 Bombay blasts and the 2008 Mumbai attacks.",
+   "source": "https://www.123telugu.com/mnews/prahaar-ott-release-critically-acclaimed-courtroom-drama-locks-streaming-date-prp.html",
+   "reception": "Mixed",
+   "criticScore": "Outlook 3/5; India TV 2.5/5",
+   "ratingSource": "https://www.outlookindia.com/art-entertainment/prahaar-box-office-collection-day-1-rajkummar-raos-film-earns-352-crore-worldwide",
+   "verdict": null,
+   "verdictSource": "https://www.pinkvilla.com/entertainment/box-office/prahaar-the-untold-story-of-ujjwal-nikam-final-box-office-rajkummar-rao-starrer-legal-drama-to-wrap-theatrical-run-at-rs-19-50-crore-1406258",
+   "boxOffice": "₹19.5 cr net India (final; called a big disappointment)",
+   "money": "INR",
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1081010,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/8S2DXdKY23wfYq4v0awYXov4c8g.jpg"
   },
   {
    "id": "the-murder-of-jonbenet-ramsey-2026",
@@ -918,31 +991,6 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/oivNoB5LjaWBLZXjRuqOHKHJU6y.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/4NuTkyRvcKtDuoYTnQ9UDaO7AU4.jpg"
-  },
-  {
-   "id": "itllu-arjuna-2026",
-   "title": "Itllu Arjuna",
-   "year": 2026,
-   "lang": "te",
-   "kind": "movie",
-   "platform": "Prime Video",
-   "ottDate": "2026-12-04",
-   "dateConfirmed": true,
-   "status": "streaming",
-   "theatricalDate": "2026-11-13",
-   "genres": [
-    "Romance",
-    "Action",
-    "Thriller"
-   ],
-   "cast": "Aniesh, Anaswara Rajan",
-   "director": "Mahesh Uppala",
-   "synopsis": "A mute man trying to leave his past behind is pulled back into danger when a pen drive holding the password to a huge transaction goes missing.",
-   "source": "https://www.pinkvilla.com/entertainment/south/10-south-ott-releases-to-watch-this-week-suriya-nazriya-nazim-starrer-scene-to-aniesh-anaswara-rajans-itllu-arjuna-1406747",
-   "tmdbId": 1440539,
-   "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg"
   },
   {
    "id": "panchayat-season-5-2026",
