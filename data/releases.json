@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-09T12:00:00+05:30",
- "count": 189,
+ "updatedAt": "2026-12-10T12:00:00+05:30",
+ "count": 190,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -689,6 +689,31 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/8S2DXdKY23wfYq4v0awYXov4c8g.jpg"
   },
   {
+   "id": "how-to-make-a-killing-2026",
+   "title": "How to Make a Killing",
+   "year": 2026,
+   "lang": "en",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ],
+   "cast": "Glen Powell, Margaret Qualley, Ed Harris, Jessica Henwick, Topher Grace",
+   "director": "John Patton Ford",
+   "dubs": [],
+   "synopsis": "A man cut off from his family's fortune sets out to remove the relatives standing between him and the inheritance.",
+   "source": "https://www.siasat.com/15-ott-releases-this-week-dec-7-13-dr-hassan-to-bad-day-3595232/",
+   "budgetNote": "India streaming date from weekly roundups (Siasat, Filmibeat); no ZEE5 announcement found",
+   "tmdbId": 467905,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg"
+  },
+  {
    "id": "the-murder-of-jonbenet-ramsey-2026",
    "title": "The Murder of JonBenét Ramsey",
    "year": 2026,
@@ -697,7 +722,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-10",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Crime",
@@ -722,7 +747,7 @@
    "platform": "JioHotstar",
    "ottDate": "2026-12-08",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Comedy",
