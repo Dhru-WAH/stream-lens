@@ -36,9 +36,9 @@ push reaches the phone. Work only inside this repository and touch no file other
 ## Each run
 
 1. Read `data/releases.json`.
-2. **Find new titles**: search the web for OTT releases in India over the **last 7 days** (or since
+2. **Find new titles**: search the web for OTT releases in India over the **last 3 days** (or since
    `updatedAt`, whichever is earlier), plus newly announced upcoming dates (through roughly 8 weeks ahead).
-   Always look back the full 7 days even if the last run was yesterday: a title announced late, or a run
+   Always look back the full 3 days even if the last run was yesterday: a title announced late, or a run
    that failed or found nothing, must not slip through. Check each find against existing ids and titles so
    nothing is added twice. Also check "OTT releases this week" round-ups per language, not only dated news. Good sources: 123telugu, Gulte, Greatandhra,
    OTTplay, Sacnilk, Pinkvilla, Indian Express, Koimoi, Bollywood Hungama, platform announcements.
