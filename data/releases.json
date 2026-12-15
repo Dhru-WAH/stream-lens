@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-14T10:40:13+05:30",
- "count": 192,
+ "updatedAt": "2026-12-15T11:17:45+05:30",
+ "count": 194,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -269,10 +269,10 @@
    "ratingSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
    "verdict": null,
    "verdictSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-   "boxOffice": "₹64.33 cr worldwide (est., 10 days, still running)",
+   "boxOffice": "₹81 cr worldwide (Wikipedia)",
    "money": "INR",
    "budgetAmt": 60,
-   "grossAmt": 64.33,
+   "grossAmt": 81,
    "breakEvenAmt": null,
    "budgetNote": "₹60 cr reported",
    "budgetSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
@@ -511,6 +511,68 @@
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg"
+  },
+  {
+   "id": "ene-repeat-2026",
+   "title": "ENE Repeat",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-12-17",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-11-19",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "cast": "Vishwak Sen, Abhinav Gomatam, Venkatesh Kakumanu, Maganti Srinath",
+   "director": "Tharun Bhascker",
+   "dubs": [
+    "ta",
+    "hi",
+    "kn",
+    "ml"
+   ],
+   "synopsis": "Sequel to Ee Nagaraniki Emaindi in which the old friends' attempt to make a film puts their friendship to the test.",
+   "source": "https://www.sakshipost.com/news/entertainment/ene-repeat-ott-update-theatrical-entertainer-gets-its-digital-release-date-484027",
+   "imdb": 7.2,
+   "ratingSource": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
+   "boxOffice": "₹51 cr worldwide (9 days)",
+   "money": "INR",
+   "budgetAmt": 40,
+   "grossAmt": 51,
+   "verdict": null,
+   "verdictSource": "https://www.filmibeat.com/telugu/news/2026/ene-repeat-telugu-states-box-office-day-9-vishwak-sen-film-nears-28-crore-worldwide-gross-hits-51-cr-539631.html",
+   "budgetNote": "₹40 cr reported",
+   "budgetSource": "https://www.koimoi.com/entertainment-news/ene-repeat-box-office-collection-vishwak-sens-film-recovers-58-of-its-budget-in-just-7-days/",
+   "tmdbId": 1505644,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg"
+  },
+  {
+   "id": "bandaa-singh-chaudhary-2024",
+   "title": "Bandaa Singh Chaudhary",
+   "year": 2024,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-16",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2024-10-25",
+   "genres": [
+    "Drama"
+   ],
+   "cast": "Arshad Warsi, Meher Vij",
+   "synopsis": "A drama starring Arshad Warsi, finally reaching streaming two years after its theatrical release.",
+   "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
+   "tmdbId": 1221191,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg"
   },
   {
    "id": "nayyi-navelli-2026",
