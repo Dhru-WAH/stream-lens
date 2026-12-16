@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-15T11:17:45+05:30",
- "count": 194,
+ "updatedAt": "2026-12-16T19:45:00+05:30",
+ "count": 195,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -388,16 +388,44 @@
    "criticScore": "NDTV 3.5/5; Wikipedia: mixed to positive",
    "ratingSource": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole",
    "verdict": null,
-   "verdictSource": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole",
-   "boxOffice": "₹132.35 cr+ worldwide (still running)",
+   "verdictSource": "https://www.theweek.in/news/entertainment/2026/12/14/operation-mole-final-box-office-collection-ott-release.amp.html",
+   "boxOffice": "₹135 cr+ worldwide (final run, The Week)",
    "money": "INR",
    "budgetAmt": null,
-   "grossAmt": 132.35,
+   "grossAmt": 135,
    "breakEvenAmt": null,
    "tmdbId": 1384528,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg"
+  },
+  {
+   "id": "rangbaaz-season-4-2026",
+   "title": "Rangbaaz Season 4",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "series",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-18",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Crime",
+    "Action"
+   ],
+   "cast": "Mohit Raina",
+   "director": null,
+   "synopsis": "The fourth season of ZEE5's crime-politics franchise brings in Mohit Raina as its new lead.",
+   "source": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 85201,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/pzs6o3OIly2SAssgP3GRCFpAKsD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/wslIMaEzoRhm93C1KAMQOpApcfI.jpg"
   },
   {
    "id": "ramayana-part-1-2026",
@@ -520,7 +548,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-12-17",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-11-19",
    "genres": [
@@ -536,7 +564,7 @@
     "ml"
    ],
    "synopsis": "Sequel to Ee Nagaraniki Emaindi in which the old friends' attempt to make a film puts their friendship to the test.",
-   "source": "https://www.sakshipost.com/news/entertainment/ene-repeat-ott-update-theatrical-entertainer-gets-its-digital-release-date-484027",
+   "source": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/",
    "imdb": 7.2,
    "ratingSource": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
    "boxOffice": "₹51 cr worldwide (9 days)",
@@ -560,19 +588,20 @@
    "kind": "movie",
    "platform": "ZEE5",
    "ottDate": "2026-12-16",
-   "dateConfirmed": false,
-   "status": "upcoming",
+   "dateConfirmed": true,
+   "status": "streaming",
    "theatricalDate": "2024-10-25",
    "genres": [
     "Drama"
    ],
-   "cast": "Arshad Warsi, Meher Vij",
+   "cast": "Arshad Warsi, Meher Vij, Alisha Chopra, Jeeveshu Ahluwalia",
    "synopsis": "A drama starring Arshad Warsi, finally reaching streaming two years after its theatrical release.",
-   "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
+   "source": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/",
    "tmdbId": 1221191,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
+   "director": "Abhishek Saxena"
   },
   {
    "id": "nayyi-navelli-2026",
