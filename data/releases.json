@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-17T12:55:00+05:30",
- "count": 197,
+ "updatedAt": "2026-12-18T12:20:00+05:30",
+ "count": 198,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -192,6 +192,33 @@
    "poster": "https://image.tmdb.org/t/p/w500/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg"
   },
   {
+   "id": "scam-2010-the-subrata-roy-saga-2027",
+   "title": "Scam 2010: The Subrata Roy Saga",
+   "year": 2027,
+   "lang": "hi",
+   "kind": "series",
+   "platform": "SonyLIV",
+   "ottDate": "2027-01-15",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Drama",
+    "Biography"
+   ],
+   "cast": "Siddharth Bodke, Kritika Singh, Moon Banerjee, Aditya Srivastava",
+   "director": "Hansal Mehta",
+   "synopsis": "The third Scam season traces the rise and fall of Sahara founder Subrata Roy, based on Tamal Bandyopadhyay's book.",
+   "source": "https://www.hollywoodreporterindia.com/amp/story/features/insight/scam-2010-teaser-hansal-mehta-returns-with-a-new-story-of-trust-and-betrayal-slated-for-january-15-2027-release",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 254580,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/41R5HsKlmbDFPylKZvvgzZqGLfF.jpg"
+  },
+  {
    "id": "pushpak-vimaan-2027",
    "title": "Pushpak Vimaan",
    "year": 2027,
@@ -350,7 +377,7 @@
    "lang": "hi",
    "kind": "movie",
    "platform": "Netflix",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-10-23",
    "genres": [
@@ -360,7 +387,7 @@
    "cast": "Ayushmann Khurrana, Sara Ali Khan, Rahul Bose, Ram Kapoor",
    "director": "Aakash Kaushik",
    "synopsis": "A Pakistani spy who loses his memory ends up in a comic mess of mistaken identity.",
-   "source": "https://www.threads.com/@insideboxoffice/post/De_q5KEDp6u/ibo-breaks-an-udta-teer-exclusive-ayushmann-khurrana-and-sara-ali-khans-unique/",
+   "source": "https://www.sakshipost.com/news/entertainment/udta-teer-ott-release-when-and-where-watch-484083",
    "imdb": 6.8,
    "imdbVotes": "864",
    "ratingSource": "https://www.justwatch.com/in/movie/udta-teer-2026",
