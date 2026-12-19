@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-18T12:20:00+05:30",
- "count": 198,
+ "updatedAt": "2026-12-19T11:55:00+05:30",
+ "count": 199,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -329,6 +329,31 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg"
   },
   {
+   "id": "mist-2026",
+   "title": "Mist",
+   "year": 2026,
+   "lang": "te",
+   "kind": "series",
+   "platform": "ETV Win",
+   "ottDate": "2026-12-20",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Romance",
+    "Mystery",
+    "Thriller"
+   ],
+   "cast": "Ajay, Sridevi Somayajulu, Vadlamani Srinivas, Rashmi",
+   "director": "Sai Harish",
+   "synopsis": "A bookish young woman's life turns dangerous after unexpected events in Uttarakhand.",
+   "source": "https://www.thehansindia.com/cinema/romantic-mystery-thriller-mist-to-premiere-on-dec-20-1152353",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null
+  },
+  {
    "id": "aakasamlo-oka-tara-2026",
    "title": "Aakasamlo Oka Tara",
    "year": 2026,
@@ -357,11 +382,11 @@
    "criticScore": "Times of India 3.5/5",
    "ratingSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
    "verdict": null,
-   "verdictSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-   "boxOffice": "₹81 cr worldwide (Wikipedia)",
+   "verdictSource": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-worldwide-box-office-dulquer-salmaan-starrer-leaves-behind-vijay-deverakondas-ranabaali/",
+   "boxOffice": "₹82 cr worldwide (Koimoi, 25 days)",
    "money": "INR",
    "budgetAmt": 60,
-   "grossAmt": 81,
+   "grossAmt": 82.32,
    "breakEvenAmt": null,
    "budgetNote": "₹60 cr reported",
    "budgetSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
@@ -462,7 +487,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-12-18",
-   "dateConfirmed": false,
+   "dateConfirmed": true,
    "status": "upcoming",
    "theatricalDate": "2026-11-20",
    "genres": [
@@ -472,7 +497,7 @@
    "cast": "Dhanush, Mammootty, Sai Pallavi, Sreeleela",
    "director": "Rajkumar Periasamy",
    "synopsis": null,
-   "source": "https://telugurise.com/en/om-operation-mole-ott-release-date",
+   "source": "https://www.filmibeat.com/tamil/news/2026/om-ott-release-date-confirmed-when-where-to-watch-dhanush-mammootty-spy-thriller-online-541389.html",
    "reception": "Mixed",
    "criticScore": "NDTV 3.5/5; Wikipedia: mixed to positive",
    "ratingSource": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole",
@@ -486,7 +511,13 @@
    "tmdbId": 1384528,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
+   "dubs": [
+    "te",
+    "hi",
+    "kn",
+    "ml"
+   ]
   },
   {
    "id": "rangbaaz-season-4-2026",
