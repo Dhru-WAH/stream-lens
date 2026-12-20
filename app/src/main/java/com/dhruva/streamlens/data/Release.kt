@@ -39,6 +39,9 @@ data class Release(
     val ratingSource: String? = null,
     val reception: String? = null,
     val criticScore: String? = null,
+    /** Tupaki review rating out of 5 (e.g. 2.75), filled by tools/tupaki.py; tupakiSource is the review page. */
+    val tupaki: Double? = null,
+    val tupakiSource: String? = null,
     val verdict: String? = null,
     val verdictSource: String? = null,
     val boxOffice: String? = null,

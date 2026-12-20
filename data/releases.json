@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-20T12:00:00+05:30",
+ "updatedAt": "2026-12-20T17:54:00+05:30",
  "count": 203,
  "titles": [
   {
@@ -101,7 +101,9 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
    "boxOffice": "₹69 cr worldwide (11 days, Sacnilk; still running)",
    "money": "INR",
-   "verdictSource": "https://www.sacnilk.com/quicknews/Vrushakarma_2026_Box_Office_Collection_Day_12"
+   "verdictSource": "https://www.sacnilk.com/quicknews/Vrushakarma_2026_Box_Office_Collection_Day_12",
+   "tupaki": 3.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9402"
   },
   {
    "id": "modern-missamma-2026",
@@ -189,7 +191,9 @@
    "budgetNote": "Netflix reported to hold digital rights; no OTT date announced",
    "tmdbId": 1619638,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9418"
   },
   {
    "id": "scam-2010-the-subrata-roy-saga-2027",
@@ -317,7 +321,9 @@
    "tmdbId": 1213243,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/5RTd3YCLWbEhbe9OXRuNX3pbT5U.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tBRSSfgqOAq7YlG8udcoJIBm2FG.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/tBRSSfgqOAq7YlG8udcoJIBm2FG.jpg",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9010"
   },
   {
    "id": "emily-in-paris-season-6-2026",
@@ -464,7 +470,9 @@
    "tmdbId": 1322273,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/lf616T7nIdAW5SCJCsySB1napfU.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/lf616T7nIdAW5SCJCsySB1napfU.jpg",
+   "tupaki": 3.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9335"
   },
   {
    "id": "udta-teer-2026",
@@ -688,7 +696,9 @@
    "imdbVotes": "8.9K",
    "ratingSource": "https://www.sacnilk.com/news/ramayana-ratings-on-imdb-bookmyshow-rotten-tomatoes-and-sacnilk-indicates-blockbuster-box-office-run",
    "reception": "Positive",
-   "criticScore": "Bollywood Hungama 5/5"
+   "criticScore": "Bollywood Hungama 5/5",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9277"
   },
   {
    "id": "call-me-bae-season-2-2026",
@@ -806,7 +816,9 @@
    "tmdbId": 1505644,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+   "tupaki": 3.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9326"
   },
   {
    "id": "bandaa-singh-chaudhary-2024",
@@ -935,7 +947,9 @@
    "tmdbId": 1450342,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/iZohKbCpE79UcpfaieWzyk5Uu08.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+   "tupaki": 1.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9355"
   },
   {
    "id": "bad-day-2026",
@@ -1022,7 +1036,9 @@
     "ml"
    ],
    "boxOffice": "₹9.19 cr worldwide (Sacnilk)",
-   "money": "INR"
+   "money": "INR",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9317"
   },
   {
    "id": "itllu-arjuna-2026",
@@ -1053,7 +1069,9 @@
     "kn",
     "ml",
     "hi"
-   ]
+   ],
+   "tupaki": 3.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9312"
   },
   {
    "id": "prahaar-2026",
@@ -1292,7 +1310,9 @@
    "tmdbId": 1402181,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
+   "tupaki": 2.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9305"
   },
   {
    "id": "dalimb-2026",
@@ -1385,7 +1405,9 @@
     "hi",
     "kn",
     "ml"
-   ]
+   ],
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9304"
   },
   {
    "id": "secret-soldier-2026",
@@ -1716,7 +1738,9 @@
    "tmdbId": 1709391,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/tKYOK8iMxkhJhug3LJ2yvC5QY8M.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9201"
   },
   {
    "id": "dhai-chaal-2026",
@@ -1782,7 +1806,9 @@
     "ml"
    ],
    "reception": "Mixed",
-   "criticScore": "Gulte 2.25/5"
+   "criticScore": "Gulte 2.25/5",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9244"
   },
   {
    "id": "spider-man-brand-new-day-2026",
@@ -1825,7 +1851,9 @@
    "tmdbId": 969681,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+   "tupaki": 3.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8919"
   },
   {
    "id": "supergirl-2026",
@@ -1986,7 +2014,9 @@
    "tmdbId": 1610188,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dt6VT9GSCH6PSnTvngbF0IEnAho.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/4E7AhaPeYQbJQtumREm9IDo16bm.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9213"
   },
   {
    "id": "the-vvaan-force-of-the-forrest-2026",
@@ -2081,7 +2111,9 @@
    "source": "https://www.123telugu.com/mnews/ott-releases-from-nov-16-to-nov-22-what-to-watch-this-week-on-netflix-jiohotstar-prime-video-and-others-hk.html",
    "tmdbId": 1542674,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/ee6LvOKRPN88llyeaOMMXSg9u5N.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/ee6LvOKRPN88llyeaOMMXSg9u5N.jpg",
+   "tupaki": 1.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9147"
   },
   {
    "id": "teen-tigada-2026",
@@ -2230,7 +2262,9 @@
    "tmdbId": 1637705,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/8jPyjKZE2Bnm3esvDmWZyGA8mkr.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/uekvmfoHfefO1w1HDacdo8hvy8x.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/uekvmfoHfefO1w1HDacdo8hvy8x.jpg",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9267"
   },
   {
    "id": "madden-2026",
@@ -2332,7 +2366,9 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/bulFtfy3oBQtCnAMSi7g6DSSds3.jpg",
-   "ottDate": "2026-11-17"
+   "ottDate": "2026-11-17",
+   "tupaki": 3.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8879"
   },
   {
    "id": "premada-oorali-2026",
@@ -2500,7 +2536,9 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/xpImgnsxuqb3VOp0QRtXTS5uBRi.jpg",
-   "verdictSource": "https://www.koimoi.com/box-office/ranabaali-box-office-closing-collection-vijay-deverakondas-film-recovers-less-than-50-of-its-budget/"
+   "verdictSource": "https://www.koimoi.com/box-office/ranabaali-box-office-closing-collection-vijay-deverakondas-film-recovers-less-than-50-of-its-budget/",
+   "tupaki": 2.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9221"
   },
   {
    "id": "student-of-the-year-after-dark-2026",
@@ -3035,7 +3073,9 @@
    "tmdbId": 1690876,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/gwyOrA2t78PT5xrayNRvqZisTpZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/tQEWJC6Mnjlltjwgpv8s0BgPOdF.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/tQEWJC6Mnjlltjwgpv8s0BgPOdF.jpg",
+   "tupaki": 2.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9165"
   },
   {
    "id": "minions-monsters-2026",
@@ -3111,7 +3151,9 @@
    "tmdbId": 1428295,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/pvRJWA4WnaoPeQ7Fs7G9P7EKu6h.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/zsAbkmTkGE3l98Jhvdiy7ybNFo8.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/zsAbkmTkGE3l98Jhvdiy7ybNFo8.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9173"
   },
   {
    "id": "don-t-trouble-the-trouble-2026",
@@ -3152,7 +3194,9 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/A0uqqpeLhGfOsW6muky7xvLd8Qf.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/iWVgNbAB4fCqzOPJXNLOZP4zfbK.jpg",
-   "ottDate": "2026-10-30"
+   "ottDate": "2026-10-30",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9153"
   },
   {
    "id": "sub-inspector-yugandhar-2026",
@@ -3379,7 +3423,9 @@
    "tmdbId": 1456196,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/qDt0ZouigmSNZUFBfymK6hsO8Zi.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/om9NZwnnAfFRHDglfMHG7qiojdd.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/om9NZwnnAfFRHDglfMHG7qiojdd.jpg",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9156"
   },
   {
    "id": "baththa-2026",
@@ -3571,7 +3617,9 @@
    "tmdbId": 1376856,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/smghVMoMWSIFi5dgIz4w1UIcEcY.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/7AcH5TFppoMusNkCBLaQP6UOODp.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/7AcH5TFppoMusNkCBLaQP6UOODp.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9125"
   },
   {
    "id": "naa-wife-missing-2026",
@@ -4024,7 +4072,9 @@
    "tmdbId": 1408158,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/vqt0fIHy8dkSpUtVcrN1NaaANl8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/5V1EhtFaeGfn8lRozOKDaCKGQWf.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/5V1EhtFaeGfn8lRozOKDaCKGQWf.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9079"
   },
   {
    "id": "awarapan-2-2026",
@@ -4266,7 +4316,9 @@
    "tmdbId": 1465943,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xO0YZ1zKFSSpM7dIsvssWKabp6J.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/xO0YZ1zKFSSpM7dIsvssWKabp6J.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9075"
   },
   {
    "id": "ishqa-ishqa-2026",
@@ -4384,7 +4436,9 @@
    "tmdbId": 1049064,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/hYfu1SIE1wViNVPT0zdlqTwpPeb.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/qfZSKbfit41qcjBOvUDWV2v9WEz.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/qfZSKbfit41qcjBOvUDWV2v9WEz.jpg",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9087"
   },
   {
    "id": "bethlehem-kudumba-unit-2026",
@@ -4494,7 +4548,9 @@
    "tmdbId": 1669281,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/p8NASLkwMuWJMzncvNViscP6hgj.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/z5Lm7BZ6yZ9PY6eHEsFss6pMdhx.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/z5Lm7BZ6yZ9PY6eHEsFss6pMdhx.jpg",
+   "tupaki": 2.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9027"
   },
   {
    "id": "ohh-my-dog-2026",
@@ -4623,7 +4679,9 @@
    "tmdbId": 1751736,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/3GeLO1YuFbXklGouyTXx9VzxRl6.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xc2FcqECrPBN2nq9qZlaUt7ICAu.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/xc2FcqECrPBN2nq9qZlaUt7ICAu.jpg",
+   "tupaki": 2.5,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8998"
   },
   {
    "id": "bombay-stories-2026",
@@ -4717,7 +4775,9 @@
    "tmdbId": 1560208,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/tPkKq60dSC12I3ARollNuZsY4Jv.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/47l089ZSyxNXgNdMWXrcAVcTwRm.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/47l089ZSyxNXgNdMWXrcAVcTwRm.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9033"
   },
   {
    "id": "hunkkaar-the-roar-2026",
@@ -4838,7 +4898,9 @@
    "tmdbId": 1747034,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/jc8tGN6w8Gc6yGkELxfUZAYQqYz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/ofJLY9eDdOaKMD5TeCd39qhfL7z.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/ofJLY9eDdOaKMD5TeCd39qhfL7z.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8969"
   },
   {
    "id": "shaque-trust-no-one-2026",
@@ -5003,7 +5065,9 @@
    "tmdbId": 1441228,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/578jrGVEN4a5rxJGtkt9sMI2w6c.jpg",
+   "tupaki": 3.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8983"
   },
   {
    "id": "thudakkam-2026",
@@ -5375,7 +5439,9 @@
    "tmdbId": 1408162,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8956"
   },
   {
    "id": "chumbak-2026",
@@ -5470,7 +5536,9 @@
    "tmdbId": 1423253,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/vUEb8v8W5ANRXhydogbmjXfRfni.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/qMcVNK71eq1oWWbAt62ZLEkEQnO.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/qMcVNK71eq1oWWbAt62ZLEkEQnO.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8935"
   },
   {
    "id": "jagamae-sangeetham-2026",
@@ -5705,7 +5773,9 @@
    "tmdbId": 1750516,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/sZsHYS3ckPoSUBnEB5J3CiE3oBV.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/w2HSqxbdgkN6d6Rg5HvCUaMpG7x.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/w2HSqxbdgkN6d6Rg5HvCUaMpG7x.jpg",
+   "tupaki": 2.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8975"
   },
   {
    "id": "michael-2026",
@@ -6038,7 +6108,9 @@
    "tmdbId": 1740614,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/xwktbz1EQrNTJVNkbXFrycBCIj4.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/hwxT1gsIUJU0nHRTTgtUzkPpXtr.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/hwxT1gsIUJU0nHRTTgtUzkPpXtr.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8933"
   },
   {
    "id": "i-nobody-2026",
@@ -6208,7 +6280,9 @@
    "tmdbId": 1443136,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/hACM25xigqIYeRgylB0epf34hmk.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/bccUtSQMXlZ5Cy2pYGuxg4bwHAr.jpg",
+   "tupaki": 3.0,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8902"
   },
   {
    "id": "jana-nayagan-2026",
@@ -6245,7 +6319,9 @@
    "tmdbId": 1235877,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8892"
   },
   {
    "id": "srinivasa-mangapuram-2026",
@@ -6283,7 +6359,9 @@
    "tmdbId": 1577326,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/cN6igPJlKFuk5rTrAipQU4qUkWW.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/lOGjVIXrqj6udJAS1sEpwRTkNsZ.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/lOGjVIXrqj6udJAS1sEpwRTkNsZ.jpg",
+   "tupaki": 2.25,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-8922"
   },
   {
    "id": "mister-middle-class-2026",

@@ -4,6 +4,7 @@ import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -197,18 +198,33 @@ private fun Score(value: Double, sub: String?, onSub: (() -> Unit)?) {
     if (sub != null) Text(sub, style = MaterialTheme.typography.bodySmall, modifier = if (onSub != null) Modifier.then(Modifier.padding(0.dp)) else Modifier)
 }
 
-/** IMDb, BookMyShow and critics, side by side. */
+/** Tupaki's rating out of 5; tapping it opens the review. */
+@Composable
+private fun TupakiTile(value: Double, src: String?, open: (String) -> Unit, modifier: Modifier) {
+    Tile("Tupaki", if (src != null) modifier.clickable { open(src) } else modifier) {
+        Text(
+            androidx.compose.ui.text.buildAnnotatedString {
+                append(String.format(Locale.US, "%.2f", value).trimEnd('0').trimEnd('.'))
+                withStyle(androidx.compose.ui.text.SpanStyle(fontSize = 13.sp, color = Palette.Muted)) { append("/5") }
+            },
+            fontSize = 22.sp,
+            fontWeight = FontWeight.SemiBold,
+        )
+        if (src != null) Text("Read review ›", style = MaterialTheme.typography.bodySmall)
+    }
+}
+
+/** IMDb, BookMyShow, Tupaki and critics, side by side (critics drop to their own row when all three scores are there). */
 @Composable
 private fun Performance(r: Release, out: Boolean, open: (String) -> Unit) {
     val rv = mapOf("Positive" to "Good reviews", "Mixed" to "Mixed reviews", "Negative" to "Poor reviews")[r.reception]
-    if (r.imdb == null && r.bms == null && r.criticScore == null && rv == null) {
+    if (r.imdb == null && r.bms == null && r.tupaki == null && r.criticScore == null && rv == null) {
         if (!out) Text("Not out yet, so no ratings or verdict.", style = MaterialTheme.typography.bodySmall)
         return
     }
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        r.imdb?.let { Tile("IMDb", Modifier.weight(1f)) { Score(it, r.imdbVotes?.let { v -> "$v votes" }, null) } }
-        r.bms?.let { Tile("BookMyShow", Modifier.weight(1f)) { Score(it, r.bmsVotes?.let { v -> "$v votes" }, null) } }
-        if (r.criticScore != null || rv != null) Tile("Critics", Modifier.weight(1f)) {
+    val hasCritics = r.criticScore != null || rv != null
+    val critics: @Composable (Modifier) -> Unit = { m ->
+        Tile("Critics", m) {
             r.criticScore?.let { Text(it, fontSize = 15.sp, fontWeight = FontWeight.SemiBold) }
             if (rv != null) Text(
                 rv,
@@ -217,6 +233,16 @@ private fun Performance(r: Release, out: Boolean, open: (String) -> Unit) {
                 color = when (r.reception) { "Positive" -> Palette.Good; "Negative" -> Palette.Rose; else -> Palette.Muted },
             )
         }
+    }
+    val scores = listOfNotNull(r.imdb, r.bms, r.tupaki).size
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            r.imdb?.let { Tile("IMDb", Modifier.weight(1f)) { Score(it, r.imdbVotes?.let { v -> "$v votes" }, null) } }
+            r.bms?.let { Tile("BookMyShow", Modifier.weight(1f)) { Score(it, r.bmsVotes?.let { v -> "$v votes" }, null) } }
+            r.tupaki?.let { TupakiTile(it, r.tupakiSource, open, Modifier.weight(1f)) }
+            if (hasCritics && scores < 3) critics(Modifier.weight(1f))
+        }
+        if (hasCritics && scores >= 3) critics(Modifier.fillMaxWidth())
     }
 }
 

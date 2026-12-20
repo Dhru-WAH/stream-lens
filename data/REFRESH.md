@@ -54,9 +54,14 @@ push reaches the phone. Work only inside this repository and touch no file other
    `tmdbType`. Don't hand-edit those fields; if the script can't match a title, leave it (the app draws art).
    If you renamed a title or the script shows a clearly wrong match, delete that title's four poster fields
    and rerun.
-6. Drop titles whose `ottDate` is more than 120 days old **and** that have nothing new to add; keep
+6. **Tupaki ratings:** run `python3 tools/tupaki.py`. It reads Tupaki's latest reviews (www.tupaki.com,
+   rating at the end as "రేటింగ్ - 2.75/5") and writes `tupaki` (out of 5) and `tupakiSource` for titles
+   that match by English name and date. Check the `+` lines it prints: if a match is clearly the wrong film,
+   remove those two fields for that title. A title Tupaki hasn't reviewed stays without them; don't fill
+   them by hand from other sites. (Backfill after a long gap: `python3 tools/tupaki.py --since YYYY-MM-DD`.)
+7. Drop titles whose `ottDate` is more than 120 days old **and** that have nothing new to add; keep
    everything else.
-7. Set `updatedAt` to now (IST, ISO 8601), set `count`, keep the list sorted by `ottDate` newest first
+8. Set `updatedAt` to now (IST, ISO 8601), set `count`, keep the list sorted by `ottDate` newest first
    (no-date titles first), validate (see below), then commit and push to `main` with a message such as
    `Refresh: +3 new, 5 updated (2026-10-27)`. If nothing changed, do not commit.
 
@@ -85,6 +90,7 @@ titles that are already complete. Keep total web searches under about 150 per ru
   "bms": 6.7, "bmsVotes": "6.2K",
   "reception": "Mixed",                  // Positive | Mixed | Negative
   "criticScore": "123telugu 2.75/5",
+  "tupaki": 2.75, "tupakiSource": "https://www.tupaki.com/movies-reviews/content-…",  // tools/tupaki.py only
   "verdict": "Below Average",            // All Time Blockbuster | Blockbuster | Super Hit | Hit |
                                          // Above Average | Average | Below Average | Flop | Disaster
   "verdictSource": "https://…",
