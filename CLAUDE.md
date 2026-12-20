@@ -11,7 +11,7 @@ comes first, then Hindi, notable English titles, and well-rated or high-profile 
 titles. Each title shows ratings, box-office verdict and budget, and Dhruva keeps a private watched list,
 watchlist and star ratings.
 
-- Package `com.dhruva.streamlens`, minSdk 26, target/compile SDK 37. Current version **1.5 (versionCode 6)**.
+- Package `com.dhruva.streamlens`, minSdk 26, target/compile SDK 37. Current version **1.6 (versionCode 7)**.
 - Repo `Dhru-WAH/stream-lens` (public). The app downloads `data/releases.json` from `main` via
   raw.githubusercontent.com, so **anything pushed to `data/releases.json` on `main` goes live on the phone**.
 
@@ -43,6 +43,7 @@ app/src/main/java/com/dhruva/streamlens/
   work/Alerts.kt          notifications: watchlist title started streaming; optional new-title alerts per language
 app/src/main/assets/releases.json   bundled snapshot for first launch (refresh it when releasing a new APK)
 tools/posters.py        TMDB poster/backdrop filler used by the refresh job
+tools/tupaki.py         Tupaki review-rating filler used by the refresh job (cache in ~/.cache/streamlens)
 data/REFRESH.md         the refresh job's instructions (inclusion rules, record format, validation)
 ```
 Splash screen and house brand: on Android 12+ the launch screen is ivory with a "by Dhruva" signature
@@ -54,6 +55,7 @@ Splash screen and house brand: on Android 12+ the launch screen is ivory with a 
 - 1.3: Movies and Web series browsed separately.
 - 1.4: real TMDB posters on tiles and in details.
 - 1.5 (2026-11-12): "Must watch" stamp; Tamil, Malayalam and Kannada titles; first build on Windows.
+- 1.6 (2026-12-20): Tupaki rating (out of 5) in title details, tap to open the review; first build on the new Mac.
 
 ## Daily refresh (scheduled on the new Mac, 2026-11-14)
 The Claude scheduled task `streamlens-daily-refresh` runs daily at ~11 am IST (or when the Claude app next
@@ -86,12 +88,11 @@ The toolchain is AGP 9.4.1, Gradle 9.8.0 (wrapper), Kotlin 2.4.20, KSP 2.3.12 (f
 
 ### Signing (important)
 An update must be signed with the same key as the installed app.
-- v1.5 is signed with the Windows PC's `~/.android/debug.keystore`. Its SHA-256 certificate fingerprint is
-  `52:92:66:E8:2E:A0:83:D2:1B:A2:DD:D0:A6:D4:F2:D6:B1:13:8B:31:B5:73:DB:AB:55:61:2D:3E:4B:A4:4D:4B`.
-- Copy that keystore to the Mac as `~/.android/debug.keystore` before the first Mac build, then check it with
-  `keytool -list -v -keystore ~/.android/debug.keystore -storepass android | grep SHA256`.
-- If the key differs, updating fails. The way out is Settings › Backup in the app, uninstall, install,
-  then Restore. That already happened once (v1.4 → v1.5), when the old Mac's key was lost.
+- From v1.6 (2026-12-20) builds are signed with the new Mac's `~/.android/debug.keystore` (the same key as
+  Dhruva's other apps), SHA-256 `6A:24:46:35:EE:40:21:0A:60:95:44:2E:81:FA:C0:6F:3D:9A:1D:C1:CB:A8:40:0E:7A:AE:26:AC:15:26:2A:5D`.
+  Check with `keytool -list -v -keystore ~/.android/debug.keystore -storepass android | grep SHA256`.
+- v1.5 was signed with the Windows PC's key (`52:92:66:E8:…:4D:4B`), so going from 1.5 to 1.6 needs
+  Settings › Backup in the app, uninstall, install 1.6, then Restore. (Same as v1.4 → v1.5.)
 
 ## Rules to keep
 - Never commit tokens or keystores.
