@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-19T11:55:00+05:30",
- "count": 199,
+ "updatedAt": "2026-12-20T12:00:00+05:30",
+ "count": 203,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -277,6 +277,49 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
   },
   {
+   "id": "toxic-2026",
+   "title": "Toxic: A Fairy Tale for Grown-Ups",
+   "year": 2026,
+   "lang": "kn",
+   "kind": "movie",
+   "platform": "ZEE5",
+   "ottDate": "2026-12-25",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-08-26",
+   "genres": [
+    "Thriller",
+    "Crime"
+   ],
+   "cast": "Yash, Kiara Advani, Nayanthara, Huma Qureshi, Tara Sutaria, Rukmini Vasanth",
+   "director": "Geetu Mohandas",
+   "dubs": [
+    "en",
+    "hi",
+    "te",
+    "ta",
+    "ml"
+   ],
+   "synopsis": "A gangster in Portuguese-ruled Goa leaves a trail of violent deaths hiding a split identity.",
+   "source": "https://andhravilas.net/yash-toxic-ott-release-zee5-december-25/",
+   "reception": "Negative",
+   "criticScore": "Rotten Tomatoes 21% (28 critics); NDTV 3/5; Firstpost 2.5/5",
+   "ratingSource": "https://en.wikipedia.org/wiki/Toxic_(2026_film)",
+   "verdict": "Disaster",
+   "verdictSource": "https://en.wikipedia.org/wiki/Toxic_(2026_film)",
+   "boxOffice": "₹338 cr worldwide (Wikipedia)",
+   "money": "INR",
+   "budgetAmt": 500,
+   "grossAmt": 337.8,
+   "breakEvenAmt": null,
+   "budgetNote": "₹500–1,000 cr reported",
+   "budgetSource": "https://en.wikipedia.org/wiki/Toxic_(2026_film)",
+   "tmdbId": 1213243,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/5RTd3YCLWbEhbe9OXRuNX3pbT5U.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/tBRSSfgqOAq7YlG8udcoJIBm2FG.jpg"
+  },
+  {
    "id": "emily-in-paris-season-6-2026",
    "title": "Emily in Paris Season 6",
    "year": 2026,
@@ -303,6 +346,34 @@
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/A8tZ1WazaKrS1lSuzhRII86wWZy.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
+  },
+  {
+   "id": "adhure-hum-adhure-tum-2026",
+   "title": "Adhure Hum Adhure Tum",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-12-24",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Romance",
+    "Comedy"
+   ],
+   "cast": "Imran Khan, Bhumi Pednekar, Gurfateh Pirzada",
+   "director": "Danish Aslam",
+   "synopsis": "A love triangle about marriage and second chances, marking Imran Khan's return to acting.",
+   "source": "https://www.koimoi.com/bollywood-news/adhure-hum-adhure-tum-when-where-to-watch-imran-khan-bhumi-pednekar-gurfateh-pirzadas-rom-com/",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1395907,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
@@ -361,8 +432,8 @@
    "kind": "movie",
    "platform": "Netflix",
    "ottDate": "2026-12-18",
-   "dateConfirmed": false,
-   "status": "upcoming",
+   "dateConfirmed": true,
+   "status": "streaming",
    "theatricalDate": "2026-11-20",
    "genres": [
     "Sci-Fi",
@@ -377,7 +448,7 @@
     "kn"
    ],
    "synopsis": "A village mechanic stands behind his young wife's dream of becoming an astronaut.",
-   "source": "https://www.123telugu.com/mnews/ott-buzz-aakasamlo-oka-tara-to-stream-on-netflix-from-december-18-hk.html",
+   "source": "https://www.oneindia.com/entertainment/new-ott-releases-this-week-in-tamil-telugu-hindi-malayalam-in-dec-3rd-week-8293819.html",
    "reception": "Positive",
    "criticScore": "Times of India 3.5/5",
    "ratingSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
@@ -403,7 +474,7 @@
    "kind": "movie",
    "platform": "Netflix",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-10-23",
    "genres": [
     "Comedy",
@@ -438,7 +509,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "genres": [
     "Animation",
     "Sci-Fi",
@@ -462,7 +533,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Talk Show"
@@ -488,7 +559,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-20",
    "genres": [
     "Spy",
@@ -528,7 +599,7 @@
    "platform": "ZEE5",
    "ottDate": "2026-12-18",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Crime",
@@ -548,6 +619,43 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/wslIMaEzoRhm93C1KAMQOpApcfI.jpg"
   },
   {
+   "id": "killer-2026",
+   "title": "KilleR",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": "2026-12-18",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-10-30",
+   "genres": [
+    "Sci-Fi",
+    "Action",
+    "Thriller"
+   ],
+   "cast": "Jyothi Poorvaj, Manish Gilada, Chandrakanth Kollu, Vishal Raj, Archana Ananth",
+   "director": "Poorvaj",
+   "dubs": [
+    "ta",
+    "hi",
+    "kn",
+    "ml"
+   ],
+   "synopsis": "A police probe into a woman with many claimed identities leads to a scientist's AI experiment.",
+   "source": "https://telugurise.com/en/killer-telugu-ott-release-date",
+   "reception": "Mixed",
+   "criticScore": "The Hans India 3/5",
+   "ratingSource": "https://www.thehansindia.com/cinema/killer-review-jyothi-poorvaj-delivers-in-the-ambitious-sci-fi-thriller-1137536",
+   "verdict": null,
+   "money": "INR",
+   "budgetAmt": 5,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "budgetNote": "₹5 cr reported",
+   "budgetSource": "https://www.thehansindia.com/cinema/killer-review-jyothi-poorvaj-delivers-in-the-ambitious-sci-fi-thriller-1137536"
+  },
+  {
    "id": "ramayana-part-1-2026",
    "title": "Ramayana: Part 1",
    "year": 2026,
@@ -556,7 +664,7 @@
    "platform": "JioHotstar",
    "ottDate": "2026-12-17",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-05",
    "genres": [
     "Mythology",
@@ -591,7 +699,7 @@
    "platform": "Prime Video",
    "ottDate": "2026-12-17",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Comedy",
@@ -616,7 +724,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-17",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Crime",
@@ -644,7 +752,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-17",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": null,
    "genres": [
     "Drama",
@@ -669,7 +777,7 @@
    "platform": "Netflix",
    "ottDate": "2026-12-17",
    "dateConfirmed": true,
-   "status": "upcoming",
+   "status": "streaming",
    "theatricalDate": "2026-11-19",
    "genres": [
     "Comedy",
@@ -722,6 +830,37 @@
    "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
    "director": "Abhishek Saxena"
+  },
+  {
+   "id": "dark-chocolate-2026",
+   "title": "Dark Chocolate",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": "2026-12-15",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-11-13",
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ],
+   "cast": "Vishwadev Rachakonda, Bindu Madhavi, Rakesh Rachakonda",
+   "director": "Shashank Srivatsavaya",
+   "synopsis": "A fading film star insists three people from his past are figments of his imagination.",
+   "source": "https://www.filmibeat.com/telugu/news/2026/dark-chocolate-now-streaming-on-ott-where-to-watch-vishwadev-rachakonda-bindu-madhavi-film-online-541285.html",
+   "verdict": null,
+   "boxOffice": "₹0.04 cr worldwide (Sacnilk, 4 days)",
+   "money": "INR",
+   "budgetAmt": null,
+   "grossAmt": 0.04,
+   "breakEvenAmt": null,
+   "verdictSource": "https://www.sacnilk.com/movie/Dark_Chocolate_2026",
+   "tmdbId": 1445172,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/7EbyyzupVchdlo98HYHx1c17cKT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/aIXcdgeixGboexeao03FWslhqUG.jpg"
   },
   {
    "id": "nayyi-navelli-2026",
