@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-22T11:16:54+05:30",
- "count": 203,
+ "updatedAt": "2026-12-23T11:19:09+05:30",
+ "count": 208,
  "titles": [
   {
    "id": "karmakhya-2026",
@@ -142,20 +142,22 @@
    "source": "https://www.filmibeat.com/telugu/news/2026/idupu-kayitham-ott-release-where-watch-priyadarshi-pulikonda-naga-durga-gutha-film-after-theatrical-541191.html",
    "reception": "Mixed",
    "criticScore": "Gulte 2.75/5; Flickonclick 3/5; M9 2.25/5",
-   "ratingSource": "https://www.gulte.com/moviereviews/447588/idupu-kayitham-movie-review",
+   "ratingSource": "https://www.justwatch.com/in/movie/idupu-kayitham",
    "verdict": null,
-   "verdictSource": "https://www.sacnilk.com/quicknews/Idupu_Kayitham_2026_Box_Office_Collection_Day_11",
-   "boxOffice": "₹38.18 cr worldwide (Sacnilk, 11 days; still running)",
+   "verdictSource": "https://www.sacnilk.com/movie/Idupu_Kayitham_2026",
+   "boxOffice": "₹36.22 cr worldwide (Sacnilk, 12 days; still running)",
    "money": "INR",
    "budgetAmt": null,
-   "grossAmt": 38.18,
+   "grossAmt": 36.22,
    "breakEvenAmt": null,
    "budgetNote": "Netflix reported to hold digital rights; no OTT date announced",
    "tmdbId": 1619638,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
    "tupaki": 2.75,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9418"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9418",
+   "imdb": 9.1,
+   "imdbVotes": "1.6K"
   },
   {
    "id": "bloodaxe-2027",
@@ -240,6 +242,62 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/qj7L3odZ8p8TcEMC6H8nFHXDuCr.jpg"
   },
   {
+   "id": "baawri-2027",
+   "title": "Baawri",
+   "year": 2027,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Prime Video",
+   "ottDate": "2027-01-08",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Crime",
+    "Drama",
+    "Comedy"
+   ],
+   "cast": "Taapsee Pannu, Sakshi Tanwar, Saurabh Shukla",
+   "director": "Anupam Sinha, Maqbool Khan",
+   "synopsis": "Two mismatched policewomen in rural Rajasthan look into a run of suspicious deaths in a village.",
+   "source": "https://ottweek.com/news/baawri-prime-video-premiere-january-8-taapsee-pannu-sakshi-tanwar",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 1888603,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/2fvC6tXWr7kQptVMJusK4ZvUiw3.jpg"
+  },
+  {
+   "id": "the-pitt-season-3-2027",
+   "title": "The Pitt Season 3",
+   "year": 2027,
+   "lang": "en",
+   "kind": "series",
+   "platform": "JioHotstar",
+   "ottDate": "2027-01-08",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": null,
+   "genres": [
+    "Drama",
+    "Medical"
+   ],
+   "cast": "Noah Wyle, Patrick Ball, Katherine LaNasa, Fiona Dourif",
+   "director": null,
+   "synopsis": "Emergency-room staff at an overstretched Pittsburgh hospital get through another punishing shift.",
+   "source": "https://eksukoon.com/the-pitt-season-3-release-date-time-episode-schedule-trailer-cast/",
+   "verdict": null,
+   "budgetAmt": null,
+   "grossAmt": null,
+   "breakEvenAmt": null,
+   "tmdbId": 250307,
+   "tmdbType": "tv",
+   "poster": "https://image.tmdb.org/t/p/w500/sOVE4s9JSnBKZjhXOqMPEWd1Kbb.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg"
+  },
+  {
    "id": "pushpak-vimaan-2027",
    "title": "Pushpak Vimaan",
    "year": 2027,
@@ -296,6 +354,45 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/pk5gPRkBn70BuzuXJ3EJFh5wTIh.jpg"
   },
   {
+   "id": "alias-rukmini-2026",
+   "title": "Alias Rukmini",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2027-01-01",
+   "dateConfirmed": false,
+   "status": "upcoming",
+   "theatricalDate": "2026-12-04",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "cast": "Nithiin, Aafiya Sayed, Harsha Vardhan, Sai Kumar",
+   "director": "Muralikanth Devasoth",
+   "synopsis": "A court stenographer secretly writes adult fiction, and his marriage is tested when his new wife finds the books.",
+   "source": "https://www.123telugu.com/mnews/report-alias-rukmini-to-stream-on-ott-from-new-years-day-hk.html",
+   "ratingSource": "https://www.123telugu.com/reviews/nithiin-alias-rukmini-telugu-movie-review-and-rating.html",
+   "reception": "Mixed",
+   "criticScore": "123telugu 3/5; Gulte 2.5/5; Great Andhra 2.5/5",
+   "verdict": null,
+   "verdictSource": "https://www.sacnilk.com/movie/Alias_Rukmini_2026",
+   "boxOffice": "₹21.31 cr worldwide (Sacnilk, 19 days)",
+   "money": "INR",
+   "budgetAmt": 50,
+   "grossAmt": 21.31,
+   "breakEvenAmt": null,
+   "budgetNote": "₹50 cr reported",
+   "budgetSource": "https://en.wikipedia.org/wiki/Alias_Rukmini",
+   "tmdbId": 1713050,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/sbm8Rcs9ba0jVO7eAB0efNq6qMi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zM8b3Zq2dAswk4kpGYvG9Y2A0Bb.jpg",
+   "tupaki": 2.75,
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9390"
+  },
+  {
    "id": "vrushakarma-2026",
    "title": "Vrushakarma",
    "year": 2026,
@@ -317,7 +414,7 @@
    "source": "https://www.123telugu.com/mnews/vrushakarma-ott-release-naga-chaitanyas-mythical-thriller-to-stream-in-5-languages-hk.html",
    "reception": "Mixed",
    "criticScore": "Gulte 3/5; M9 2.5/5; Deccan Chronicle 2/5",
-   "ratingSource": "https://www.gulte.com/moviereviews/446228/vrushakarma-movie-review",
+   "ratingSource": "https://www.justwatch.com/in/movie/vrushakarma",
    "verdict": null,
    "budgetAmt": null,
    "grossAmt": 72.43,
@@ -327,7 +424,7 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
-   "boxOffice": "₹72.43 cr worldwide (Sacnilk, 17 days); ₹91 cr+ reported by 123telugu",
+   "boxOffice": "₹72.43 cr worldwide (Sacnilk, 19 days); ₹91 cr+ reported by 123telugu",
    "money": "INR",
    "verdictSource": "https://www.thedailyjagran.com/entertainment/news/naga-chaitanya-vrushakarma-heads-to-zee5-after-17-days-check-india-and-worldwide-box-office-10340814",
    "tupaki": 3.0,
@@ -339,7 +436,9 @@
     "ml"
    ],
    "breakEvenKind": "gross",
-   "budgetSource": "https://www.m9.news/movienews/vrushakarma-box-office-naga-chaitanya-top-grossers/"
+   "budgetSource": "https://www.m9.news/movienews/vrushakarma-box-office-naga-chaitanya-top-grossers/",
+   "imdb": 6.4,
+   "imdbVotes": "575"
   },
   {
    "id": "harry-potter-2026",
@@ -358,7 +457,13 @@
    ],
    "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout",
    "director": null,
-   "dubs": [],
+   "dubs": [
+    "hi",
+    "te",
+    "ta",
+    "kn",
+    "ml"
+   ],
    "synopsis": "HBO's series retelling of Harry Potter and the Philosopher's Stone, streaming in India via HBO Max on JioHotstar.",
    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/waiting-for-hbos-harry-potter-series-heres-when-it-arrives-release-date-time-episodes-and-where-to-watch-in-india",
    "verdict": null,
@@ -443,7 +548,7 @@
    "source": "https://www.123telugu.com/mnews/aakasamlo-oka-tara-ott-date-out-when-and-where-to-watch-dulquer-salmaans-hit-film-hk.html",
    "reception": "Positive",
    "criticScore": "Times of India 3.5/5",
-   "ratingSource": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+   "ratingSource": "https://www.justwatch.com/in/movie/aakasamlo-oka-tara",
    "verdict": null,
    "verdictSource": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-box-office-dulquer-salmaan-starrer-completes-a-month-in-theaters-heres-its-budget-collection-verdict/",
    "boxOffice": "₹83.4 cr worldwide (Koimoi, 30 days)",
@@ -459,7 +564,8 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/lf616T7nIdAW5SCJCsySB1napfU.jpg",
    "tupaki": 3.25,
    "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9335",
-   "imdb": 8.6
+   "imdb": 8.6,
+   "imdbVotes": "2.1K"
   },
   {
    "id": "vishakha-2026",
@@ -569,19 +675,58 @@
    "source": "https://www.indiatvnews.com/entertainment/ott/ott-releases-this-week-maxton-hall-season-3-part-3-emily-in-paris-6-harry-potter-series-tantara-part-3-and-others-2026-12-21-1062474",
    "reception": "Positive",
    "criticScore": "The Week 4/5; Times of India 3.5/5; Indian Express 3/5",
-   "ratingSource": "https://www.theweek.in/review/movies/2026/11/26/kunchacko-boban-movie-hail-mary-review.html",
+   "ratingSource": "https://www.justwatch.com/in/movie/hail-mary-2026",
    "verdict": null,
    "budgetAmt": null,
-   "grossAmt": 25,
+   "grossAmt": 29.06,
    "breakEvenAmt": null,
    "tmdbId": 1704200,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
    "theatricalDate": "2026-11-26",
-   "boxOffice": "₹25 cr+ worldwide (reported); India gross ₹17 cr (Sacnilk, 26 days)",
+   "boxOffice": "₹29.06 cr worldwide (Sacnilk, 27 days)",
    "money": "INR",
-   "verdictSource": "https://www.newsminimalist.com/articles/kunchacko-bobans-hail-mary-crosses-indian-rupee25-crore-at-worldwide-box-office-b2c17297"
+   "verdictSource": "https://www.sacnilk.com/movie/Hail_Mary_2026",
+   "imdb": 7.6,
+   "imdbVotes": "1.1K"
+  },
+  {
+   "id": "pehla-pyaar-doosri-baar-2026",
+   "title": "Pehla Pyaar Doosri Baar",
+   "year": 2026,
+   "lang": "hi",
+   "kind": "movie",
+   "platform": "Netflix",
+   "ottDate": "2026-12-24",
+   "dateConfirmed": true,
+   "status": "upcoming",
+   "theatricalDate": "2026-10-23",
+   "genres": [
+    "Romance",
+    "Comedy",
+    "Drama"
+   ],
+   "cast": "Sparsh Walia, Alisha Chopra, Sakshi Vaidya, Kunal Vaid, Sargun Kaur Luthra",
+   "director": "Anuj Saini",
+   "synopsis": "Three friends go to their school reunion, where old crushes and unfinished feelings catch up with them.",
+   "source": "https://www.123telugu.com/mnews/christmas-week-ott-releases-dec-21-27-aakasamlo-oka-tara-vrushakarma-vishakha-and-more-hk.html",
+   "imdb": 8.4,
+   "imdbVotes": "4.8K",
+   "ratingSource": "https://www.justwatch.com/in/movie/pehla-pyaar-doosri-baar",
+   "reception": "Mixed",
+   "criticScore": "India TV 3/5; Bollywood Hungama 2.5/5",
+   "verdict": "Flop",
+   "verdictSource": "https://english.bollywooddadi.com/pehla-pyaar-doosri-baar",
+   "boxOffice": "₹5 cr worldwide",
+   "money": "INR",
+   "budgetAmt": null,
+   "grossAmt": 4.99,
+   "breakEvenAmt": null,
+   "tmdbId": 1772549,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/iaVcws1W3owTlRSI8GKcov95UHS.jpg"
   },
   {
    "id": "the-further-mis-adventures-of-cliff-booth-2026",
@@ -605,7 +750,15 @@
    "tmdbId": 1457866,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/mHWSlvyAJRiEkCyqT91HuENbVaZ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+   "reception": "Positive",
+   "criticScore": "Rotten Tomatoes 78% (201 reviews); Metacritic 68",
+   "ratingSource": "https://totallythebomb.com/cliff-booth-reviews-explained/",
+   "dubs": [
+    "hi",
+    "te",
+    "ta"
+   ]
   },
   {
    "id": "one-night-only-2026",
@@ -627,7 +780,7 @@
    "synopsis": "Two strangers looking for real love meet on the one night of the year when single people are allowed to have sex.",
    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-ott-releases-this-week-december-21-27-2026-harry-potter-emily-in-paris-6-adhure-hum-adhure-tum",
    "imdb": 6.0,
-   "ratingSource": "https://www.primevideo.com/detail/0NIZUI43QA3CCOX713RPDBVKZ0",
+   "ratingSource": "https://www.justwatch.com/in/movie/one-night-only-2026",
    "verdict": null,
    "budgetAmt": null,
    "grossAmt": null,
@@ -635,7 +788,8 @@
    "tmdbId": 1433367,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+   "imdbVotes": "22K"
   },
   {
    "id": "mist-2026",
@@ -682,16 +836,16 @@
    "director": "Aakash Kaushik",
    "synopsis": "A Pakistani spy who loses his memory ends up in a comic mess of mistaken identity.",
    "source": "https://www.sakshipost.com/news/entertainment/udta-teer-ott-release-when-and-where-watch-484083",
-   "imdb": 6.8,
-   "imdbVotes": "864",
+   "imdb": 6.6,
+   "imdbVotes": "3.3K",
    "ratingSource": "https://www.justwatch.com/in/movie/udta-teer-2026",
    "reception": "Mixed",
    "criticScore": "Bollywood Hungama 3/5",
    "verdictSource": "https://www.sacnilk.com/movie/Udta_Teer_2026",
-   "boxOffice": "₹67.9 cr worldwide (20 days, still running)",
+   "boxOffice": "₹70.32 cr worldwide (Sacnilk, 60 days)",
    "money": "INR",
-   "grossAmt": 67.85,
-   "budgetNote": "No budget reported; gross is Sacnilk 20-day total, film still running",
+   "grossAmt": 70.32,
+   "budgetNote": "No budget reported",
    "tmdbId": 1375156,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
@@ -723,7 +877,9 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
    "reception": "Positive",
    "criticScore": "Rotten Tomatoes 91% (160 reviews); Metacritic 72",
-   "ratingSource": "https://www.nacionale.com/en/articles/ray-gunn-rotten-tomatoes-score-critics-audience-brad-bird-netflix"
+   "ratingSource": "https://www.justwatch.com/in/movie/ray-gunn",
+   "imdb": 7.5,
+   "imdbVotes": "14K"
   },
   {
    "id": "megaverse-2026",
@@ -850,14 +1006,22 @@
    "source": "https://telugurise.com/en/killer-telugu-ott-release-date",
    "reception": "Mixed",
    "criticScore": "The Hans India 3/5",
-   "ratingSource": "https://www.thehansindia.com/cinema/killer-review-jyothi-poorvaj-delivers-in-the-ambitious-sci-fi-thriller-1137536",
+   "ratingSource": "https://www.justwatch.com/in/movie/killer-2026",
    "verdict": null,
    "money": "INR",
    "budgetAmt": 5,
-   "grossAmt": null,
+   "grossAmt": 0.21,
    "breakEvenAmt": null,
    "budgetNote": "₹5 cr reported",
-   "budgetSource": "https://www.thehansindia.com/cinema/killer-review-jyothi-poorvaj-delivers-in-the-ambitious-sci-fi-thriller-1137536"
+   "budgetSource": "https://www.thehansindia.com/cinema/killer-review-jyothi-poorvaj-delivers-in-the-ambitious-sci-fi-thriller-1137536",
+   "imdb": 8.6,
+   "imdbVotes": "519",
+   "boxOffice": "₹0.21 cr worldwide (Sacnilk, 7 days)",
+   "verdictSource": "https://www.sacnilk.com/movie/Killer_2026",
+   "tmdbId": 1688459,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/hCFvyAsjLtvQAPcBKlWyOtjWZiM.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/cjZvFpROaySXNKcaIM7tYWo9Dsm.jpg"
   },
   {
    "id": "akshaya-patra-2026",
@@ -943,10 +1107,10 @@
    "director": "Nitesh Tiwari",
    "synopsis": "The first half of a big-screen retelling of the Ramayana, following Rama's exile and the rise of Ravana.",
    "source": "https://www.aninews.in/news/entertainment/bollywood/ramayana-part-one-ott-release-extended-edition-with-new-footage-to-premiere-on-jiohotstar20261211132551/",
-   "verdictSource": "https://www.sacnilk.com/big-release/ramayana_part_1_2026",
-   "boxOffice": "₹1,953.97 cr worldwide (Sacnilk, 48 days)",
+   "verdictSource": "https://www.sacnilk.com/movie/Ramayana_Part_1_2026",
+   "boxOffice": "₹1,954.70 cr worldwide (Sacnilk, 48 days)",
    "money": "INR",
-   "grossAmt": 1953.97,
+   "grossAmt": 1954.7,
    "budgetNote": "Extended edition streams on JioHotstar as rent-first (TVoD) before reaching subscribers; gross is Sacnilk 48-day total",
    "tmdbId": 656908,
    "tmdbType": "movie",
@@ -1015,9 +1179,9 @@
    "tmdbId": 1417487,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/sQ5crRc9AQJaslIPqf2Hyxxu9lx.jpg",
-   "imdb": 5.9,
-   "imdbVotes": "832",
-   "ratingSource": "https://www.imdb.com/title/tt38354266/ratings/",
+   "imdb": 7.8,
+   "imdbVotes": "5.1K",
+   "ratingSource": "https://www.justwatch.com/in/movie/chor-nikal-ke-bhaga-2",
    "reception": "Mixed",
    "criticScore": "Koimoi 3/5; Bollywood Hungama 2.5/5; India TV 2.5/5"
   },
@@ -1044,7 +1208,12 @@
    "tmdbId": 289729,
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/2cCTiVmwziEEenFFm4nVEN0zKDi.jpg",
+   "imdb": 6.0,
+   "imdbVotes": "354",
+   "ratingSource": "https://www.justwatch.com/in/tv-show/unaccustomed-earth",
+   "reception": "Positive",
+   "criticScore": "Rotten Tomatoes 73% (22 reviews)"
   },
   {
    "id": "ene-repeat-2026",
@@ -1071,8 +1240,8 @@
    ],
    "synopsis": "Sequel to Ee Nagaraniki Emaindi in which the old friends' attempt to make a film puts their friendship to the test.",
    "source": "https://www.siasat.com/netflix-to-hotstar-10-new-releases-on-ott-this-week-dec-14-20-3600873/",
-   "imdb": 7.2,
-   "ratingSource": "https://www.sacnilk.com/news/new-ott-releases-this-week-december-14-to-20-2026-ramayana-chor-nikal-ke-bhaga-2-aakasamlo-oka-tara-and-more",
+   "imdb": 6.8,
+   "ratingSource": "https://www.justwatch.com/in/movie/ene-repeat-2026",
    "boxOffice": "₹59 cr worldwide (26 days, Koimoi; last week in cinemas)",
    "money": "INR",
    "budgetAmt": 40,
@@ -1086,7 +1255,8 @@
    "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
    "tupaki": 3.0,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9326"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9326",
+   "imdbVotes": "2.4K"
   },
   {
    "id": "bandaa-singh-chaudhary-2024",
@@ -1109,7 +1279,10 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
-   "director": "Abhishek Saxena"
+   "director": "Abhishek Saxena",
+   "imdb": 5.7,
+   "imdbVotes": "5.5K",
+   "ratingSource": "https://www.justwatch.com/in/movie/bandaa-singh-chaudhary"
   },
   {
    "id": "dark-chocolate-2026",
@@ -1163,9 +1336,9 @@
    "dubs": [],
    "synopsis": "A new bride charms a chaotic Meerut family until her brother-in-law becomes convinced she is a witch.",
    "source": "https://www.bollywoodhungama.com/news/features/yami-gautam-dhars-nayyi-navelli-starts-streaming-on-prime-video/",
-   "imdb": null,
-   "imdbVotes": null,
-   "ratingSource": null,
+   "imdb": 5.0,
+   "imdbVotes": "2.1K",
+   "ratingSource": "https://www.justwatch.com/in/movie/nayyi-navelli-2026",
    "bms": null,
    "bmsVotes": null,
    "reception": "Negative",
@@ -1206,10 +1379,10 @@
    "source": "https://www.gulte.com/movienews/447283/sharwa-seriously-needs-to-rethink-his-films-ott-strategy",
    "reception": "Negative",
    "criticScore": "123telugu 2.5/5, Great Andhra 1.5/5",
-   "ratingSource": "https://www.123telugu.com/reviews/sharwanands-bhogi-telugu-movie-review-and-rating.html",
+   "ratingSource": "https://www.justwatch.com/in/movie/bhogi",
    "verdict": null,
    "budgetAmt": null,
-   "grossAmt": null,
+   "grossAmt": 9.39,
    "breakEvenAmt": null,
    "budgetNote": null,
    "tmdbId": 1450342,
@@ -1217,7 +1390,12 @@
    "poster": "https://image.tmdb.org/t/p/w500/iZohKbCpE79UcpfaieWzyk5Uu08.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg",
    "tupaki": 1.5,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9355"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9355",
+   "imdb": 6.3,
+   "imdbVotes": "1.2K",
+   "boxOffice": "₹9.39 cr worldwide (Sacnilk, 14 days)",
+   "verdictSource": "https://www.sacnilk.com/movie/Bhogi_2026",
+   "money": "INR"
   },
   {
    "id": "bad-day-2026",
@@ -1239,7 +1417,10 @@
    "source": "https://en.wikipedia.org/wiki/Bad_Day_(upcoming_film)",
    "tmdbId": 1515392,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/5oWFImTHixV6KKGe6YftXVqBn8G.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/5oWFImTHixV6KKGe6YftXVqBn8G.jpg",
+   "imdb": 5.7,
+   "imdbVotes": "15K",
+   "ratingSource": "https://www.justwatch.com/in/movie/bad-day-2026"
   },
   {
    "id": "rayavalasa-2026",
@@ -1265,7 +1446,10 @@
    "breakEvenAmt": null,
    "tmdbId": 303313,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
+   "imdb": 8.9,
+   "imdbVotes": "2.2K",
+   "ratingSource": "https://www.justwatch.com/in/movie/rayavalasa"
   },
   {
    "id": "dnk-2026",
@@ -1339,7 +1523,10 @@
     "hi"
    ],
    "tupaki": 3.0,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9312"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9312",
+   "imdb": 8.2,
+   "imdbVotes": "2.4K",
+   "ratingSource": "https://www.justwatch.com/in/movie/itllu-arjuna-2026"
   },
   {
    "id": "prahaar-2026",
@@ -1362,7 +1549,7 @@
    "source": "https://www.outlookindia.com/art-entertainment/prahaar-ott-release-when-and-where-to-watch-rajkummar-raos-legal-drama-online",
    "reception": "Mixed",
    "criticScore": "Outlook 3/5; India TV 2.5/5",
-   "ratingSource": "https://www.outlookindia.com/art-entertainment/prahaar-box-office-collection-day-1-rajkummar-raos-film-earns-352-crore-worldwide",
+   "ratingSource": "https://www.justwatch.com/in/movie/prahaar",
    "verdict": null,
    "verdictSource": "https://www.pinkvilla.com/entertainment/box-office/prahaar-the-untold-story-of-ujjwal-nikam-final-box-office-rajkummar-rao-starrer-legal-drama-to-wrap-theatrical-run-at-rs-19-50-crore-1406258",
    "boxOffice": "₹31.14 cr worldwide (final; ₹19.5 cr net India, called a big disappointment)",
@@ -1373,7 +1560,9 @@
    "tmdbId": 1081010,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/8S2DXdKY23wfYq4v0awYXov4c8g.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/8S2DXdKY23wfYq4v0awYXov4c8g.jpg",
+   "imdb": 7.7,
+   "imdbVotes": "5.7K"
   },
   {
    "id": "how-to-make-a-killing-2026",
@@ -1399,6 +1588,41 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg"
+  },
+  {
+   "id": "missing-meghana-2026",
+   "title": "Missing Meghana",
+   "year": 2026,
+   "lang": "te",
+   "kind": "movie",
+   "platform": "Aha",
+   "ottDate": "2026-12-11",
+   "dateConfirmed": true,
+   "status": "streaming",
+   "theatricalDate": "2026-09-18",
+   "genres": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ],
+   "cast": "Ram Karthik, Ammu Abhirami, Vaidika Senjaliya, Ankith Koyya",
+   "director": "Vachaspathy",
+   "synopsis": "A young woman vanishes in Visakhapatnam after booking a cab, and the search for her uncovers a string of murders.",
+   "source": "https://www.keralatv.in/missing-meghana-ott-release-date-platform/",
+   "ratingSource": "https://en.wikipedia.org/wiki/Missing_Meghana",
+   "reception": "Mixed",
+   "criticScore": "The Hans India 3/5; NTV Telugu 2.75/5; Asianet Newsable 2.75/5",
+   "verdict": null,
+   "verdictSource": "https://www.sacnilk.com/movie/Missing_Meghana_2026",
+   "boxOffice": "₹0.20 cr worldwide (Sacnilk, 7 days)",
+   "money": "INR",
+   "budgetAmt": null,
+   "grossAmt": 0.2,
+   "breakEvenAmt": null,
+   "tmdbId": 1875878,
+   "tmdbType": "movie",
+   "poster": "https://image.tmdb.org/t/p/w500/y2HjGyPumyh6Izrz4sus5ywthBo.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w780/zBjEv04dWrQ0SrcdeGLhvi9bbKP.jpg"
   },
   {
    "id": "the-murder-of-jonbenet-ramsey-2026",
@@ -1513,11 +1737,15 @@
    "reception": "Negative",
    "verdict": "Flop",
    "verdictSource": "https://www.koimoi.com/box-office/mookuthi-amman-2-mookuthi-amman-2-box-office-closing-collection-nayanthara-starrer-concludes-its-run-with-a-massive-deficit-of-78box-office/",
-   "boxOffice": "₹21.54 cr India net (closing)",
+   "boxOffice": "₹24.90 cr worldwide (Sacnilk, 47 days)",
    "money": "INR",
    "budgetAmt": 100,
    "budgetNote": "₹100 cr reported",
-   "budgetSource": "https://www.koimoi.com/box-office/mookuthi-amman-2-mookuthi-amman-2-box-office-closing-collection-nayanthara-starrer-concludes-its-run-with-a-massive-deficit-of-78box-office/"
+   "budgetSource": "https://www.koimoi.com/box-office/mookuthi-amman-2-mookuthi-amman-2-box-office-closing-collection-nayanthara-starrer-concludes-its-run-with-a-massive-deficit-of-78box-office/",
+   "imdb": 6.3,
+   "imdbVotes": "5.8K",
+   "ratingSource": "https://www.justwatch.com/in/movie/mookuthi-amman-2-2026",
+   "grossAmt": 24.9
   },
   {
    "id": "o-saathi-re-2026",
@@ -1544,7 +1772,10 @@
    "breakEvenAmt": null,
    "tmdbId": 281722,
    "tmdbType": "tv",
-   "poster": "https://image.tmdb.org/t/p/w500/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+   "imdb": 4.4,
+   "imdbVotes": "1.1K",
+   "ratingSource": "https://www.justwatch.com/in/tv-show/o-saathi-re"
   },
   {
    "id": "scene-2026",
@@ -1580,7 +1811,10 @@
    "poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
    "tupaki": 2.5,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9305"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9305",
+   "imdb": 7.8,
+   "imdbVotes": "12K",
+   "ratingSource": "https://www.justwatch.com/in/movie/scene-2026"
   },
   {
    "id": "dalimb-2026",
@@ -1603,7 +1837,10 @@
    "source": "https://filmibeat.com/top-listing/dalimb-ott-release-when-and-where-to-watch-jitendra-kumars-upcoming-psychological-thriller-online--9396.html",
    "tmdbId": 1645554,
    "tmdbType": "movie",
-   "poster": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg"
+   "poster": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg",
+   "imdb": 6.6,
+   "imdbVotes": "6.8K",
+   "ratingSource": "https://www.justwatch.com/in/movie/dalimb"
   },
   {
    "id": "srimathi-2026",
@@ -1657,7 +1894,7 @@
    "source": "https://www.123telugu.com/mnews/summer-holidays-ott-release-telugu-family-drama-locks-streaming-date-prp.html",
    "reception": "Mixed",
    "criticScore": "Gulte 2.5/5",
-   "ratingSource": "https://www.gulte.com/moviereviews/440064/summer-holidays-movie-review",
+   "ratingSource": "https://www.justwatch.com/in/movie/summer-holidays",
    "boxOffice": "₹1.02 cr worldwide (7 days)",
    "money": "INR",
    "grossAmt": 1.02,
@@ -1675,7 +1912,9 @@
     "ml"
    ],
    "tupaki": 2.75,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9304"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9304",
+   "imdb": 8.5,
+   "imdbVotes": "1.3K"
   },
   {
    "id": "secret-soldier-2026",
@@ -1812,7 +2051,10 @@
    "tmdbId": 1137888,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/9cG28CqPloosifAz4w21i0aSOI8.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/pi8c5iEPamGFaZSnxaMSVSLhMlr.jpg",
+   "imdb": 5.6,
+   "imdbVotes": "27K",
+   "ratingSource": "https://www.justwatch.com/in/movie/the-man-with-the-bag"
   },
   {
    "id": "uttar-da-puttar-2026",
@@ -1834,9 +2076,9 @@
    "synopsis": null,
    "source": "https://www.gulte.com/movienews/446561/ott-movies-web-series-this-week-30th-nov-06th-dec",
    "verdict": null,
-   "boxOffice": "₹0.19 cr worldwide (Sacnilk)",
+   "boxOffice": "₹0.45 cr worldwide (Sacnilk, 14 days)",
    "money": "INR",
-   "grossAmt": 0.19,
+   "grossAmt": 0.45,
    "budgetAmt": null,
    "breakEvenAmt": null,
    "budgetSource": "https://sacnilk.com/tag/Uttar_Da_Puttar_2026",
@@ -1844,7 +2086,11 @@
    "tmdbId": 1713420,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/gRx4Bc6GTwi8L3vq29bnciEuRgL.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/9mmubFO5AmcCcuQ6cFbBRwtwUv2.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/9mmubFO5AmcCcuQ6cFbBRwtwUv2.jpg",
+   "imdb": 7.3,
+   "imdbVotes": "13K",
+   "ratingSource": "https://www.justwatch.com/in/movie/uttar-da-puttar",
+   "verdictSource": "https://www.sacnilk.com/movie/Uttar_Da_Puttar_2026"
   },
   {
    "id": "premaku-jai-2025",
@@ -1904,10 +2150,9 @@
    "director": "Trivikram Srinivas",
    "synopsis": "Venkatesh and Trivikram team up for a family entertainer with a crime twist.",
    "source": "https://www.123telugu.com/mnews/aadarsha-kutumbam-ott-release-venkatesh-trivikrams-film-locks-streaming-date-prp.html",
-   "boxOffice": "₹73.8 cr worldwide (still running)",
+   "boxOffice": "₹75.41 cr worldwide (Sacnilk, 45 days)",
    "money": "INR",
-   "grossAmt": 73.81,
-   "budgetNote": "Gross from Koimoi, film still running",
+   "grossAmt": 75.41,
    "budgetSource": "https://www.koimoi.com/box-office/hits-flops/tollywood-telugu-box-office-collection-verdicts/",
    "tmdbId": 1496785,
    "tmdbType": "movie",
@@ -1921,7 +2166,8 @@
     "hi"
    ],
    "reception": "Mixed",
-   "criticScore": "Gulte 2.5/5"
+   "criticScore": "Gulte 2.5/5",
+   "verdictSource": "https://www.sacnilk.com/movie/Aadarsha_Kutumbam_House_No_47_2026"
   },
   {
    "id": "drishyam-the-conclusion-2026",
@@ -1943,8 +2189,8 @@
    "director": "Abhishek Pathak",
    "synopsis": "Vijay Salgaonkar faces a final reckoning over the case that has followed his family for years.",
    "source": "https://www.dnaindia.com/bollywood/report-drishyam-3-ott-release-date-when-and-where-to-watch-ajay-devgn-jaideep-ahlawat-starrer-blockbuster-thriller-3224436",
-   "imdb": 7.7,
-   "imdbVotes": "7.3K",
+   "imdb": 7.4,
+   "imdbVotes": "14K",
    "ratingSource": "https://www.justwatch.com/in/movie/drishyam-the-conclusion",
    "reception": "Positive",
    "criticScore": "Bollywood Hungama 4.5/5",
@@ -1986,9 +2232,9 @@
    ],
    "synopsis": "A devotional biopic tracing how Lakshmi Narayan Sharma became the spiritual guru Neem Karoli Baba.",
    "source": "https://hyderabadmail.com/hanuman-ansh-netflix-telugu-ott-release-november-29/",
-   "imdb": null,
-   "imdbVotes": null,
-   "ratingSource": null,
+   "imdb": 8.1,
+   "imdbVotes": "16K",
+   "ratingSource": "https://www.justwatch.com/in/movie/hanuman-ansh-2026",
    "bms": null,
    "bmsVotes": null,
    "reception": null,
@@ -2076,7 +2322,10 @@
    "reception": "Mixed",
    "criticScore": "Gulte 2.25/5",
    "tupaki": 2.75,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9244"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9244",
+   "imdb": 7.9,
+   "imdbVotes": "1.3K",
+   "ratingSource": "https://www.justwatch.com/in/movie/garividi-lakshmi"
   },
   {
    "id": "spider-man-brand-new-day-2026",
@@ -2105,8 +2354,8 @@
    ],
    "synopsis": "Living alone now that the world has forgotten Peter Parker, Spider-Man takes on a new wave of threats in New York.",
    "source": "https://www.telugu360.com/ott-options-for-november-last-weekend-2026/",
-   "imdb": 7.9,
-   "imdbVotes": "363K",
+   "imdb": 7.8,
+   "imdbVotes": "435K",
    "ratingSource": "https://www.justwatch.com/in/movie/spider-man-brand-new-day",
    "reception": "Positive",
    "criticScore": "Rotten Tomatoes 90%",
@@ -2152,7 +2401,10 @@
    "tmdbId": 1081003,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/heZQmyNvkH236ha2M3JckdUQQqb.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
+   "imdb": 5.8,
+   "imdbVotes": "128K",
+   "ratingSource": "https://www.justwatch.com/in/movie/supergirl-2026"
   },
   {
    "id": "the-mosquito-bowl-2026",
@@ -2176,7 +2428,10 @@
    "tmdbId": 1458300,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/pY4aLC1xAmcvzM4BG3mpT8AcmZW.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/6BQf817glhR9motzKeCPynPGySi.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/6BQf817glhR9motzKeCPynPGySi.jpg",
+   "imdb": 6.6,
+   "imdbVotes": "16K",
+   "ratingSource": "https://www.justwatch.com/in/movie/the-mosquito-bowl"
   },
   {
    "id": "blade-runner-2099-2026",
@@ -2197,7 +2452,10 @@
    "tmdbId": 171802,
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/gMdQMmqKu5zee7sCGGZvbSHFVb2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nuLUxzJ4bVVxafru5lgWfmcPOm7.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/nuLUxzJ4bVVxafru5lgWfmcPOm7.jpg",
+   "imdb": 6.5,
+   "imdbVotes": "22K",
+   "ratingSource": "https://www.justwatch.com/in/tv-show/blade-runner-2099"
   },
   {
    "id": "the-social-reckoning-2026",
@@ -2222,8 +2480,8 @@
    ],
    "synopsis": "Facebook whistleblower Frances Haugen teams up with a Wall Street Journal reporter to expose what the company knew.",
    "source": "https://www.indiatvnews.com/entertainment/ott/ott-releases-of-the-week-november-23-29-from-hanuman-ansh-to-blade-runner-2099-and-others-2026-11-23-1060163",
-   "imdb": 6.7,
-   "imdbVotes": "10K",
+   "imdb": 6.5,
+   "imdbVotes": "20K",
    "ratingSource": "https://www.justwatch.com/in/movie/the-social-reckoning",
    "tmdbId": 1281331,
    "tmdbType": "movie",
@@ -2284,7 +2542,10 @@
    "poster": "https://image.tmdb.org/t/p/w500/dt6VT9GSCH6PSnTvngbF0IEnAho.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/4E7AhaPeYQbJQtumREm9IDo16bm.jpg",
    "tupaki": 2.25,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9213"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9213",
+   "imdb": 7.4,
+   "imdbVotes": "667",
+   "ratingSource": "https://www.justwatch.com/in/movie/crazy-kalyanam-2026"
   },
   {
    "id": "the-vvaan-force-of-the-forrest-2026",
@@ -2351,11 +2612,13 @@
    "source": "https://www.123telugu.com/mnews/ott-alert-mythri-movie-makers-first-horror-film-418-now-streaming-on-netflix-hk.html",
    "reception": "Negative",
    "criticScore": "Gulte 2.25/5",
-   "ratingSource": "https://www.gulte.com/moviereviews/437616/418-movie-review",
+   "ratingSource": "https://www.justwatch.com/in/movie/418",
    "tmdbId": 1606527,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/aNPNi3qUdAzKdtd1fKwMdUdyUcz.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/nJjd0EHP5VPWTdGsere75SaSY4j.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
+   "imdb": 6.8,
+   "imdbVotes": "4.4K"
   },
   {
    "id": "anumana-pakshi-2026",
@@ -2431,7 +2694,10 @@
    "tmdbId": 1620668,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/7DPJPa3IX8jgthqK8sSnENrVzhA.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/qg1rZSV4aIkAlNchhyYIlPsxjtU.jpg",
+   "imdb": 7.0,
+   "imdbVotes": "5.5K",
+   "ratingSource": "https://www.justwatch.com/in/movie/mayookha"
   },
   {
    "id": "almost-arjun-2026",
@@ -2519,8 +2785,8 @@
    ],
    "synopsis": "A birthday party at a Goa nightclub turns deadly when a masked stranger starts a lethal game, and a DSP steps in to investigate.",
    "source": "https://www.filmibeat.com/telugu/news/2026/cult-now-streaming-on-ott-where-to-watch-vishwak-sen-gayatri-bharadwaj-film-online-538593.html",
-   "imdb": 4.4,
-   "ratingSource": "https://www.primevideo.com/detail/0M2G8658P8OKVE2JF5FG9PBEIP",
+   "imdb": 4.2,
+   "ratingSource": "https://www.justwatch.com/in/movie/cult-2026",
    "reception": "Negative",
    "criticScore": "Gulte 2/5",
    "boxOffice": "₹5.43 cr worldwide (14 days)",
@@ -2532,7 +2798,8 @@
    "poster": "https://image.tmdb.org/t/p/w500/8jPyjKZE2Bnm3esvDmWZyGA8mkr.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/uekvmfoHfefO1w1HDacdo8hvy8x.jpg",
    "tupaki": 2.0,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9267"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9267",
+   "imdbVotes": "454"
   },
   {
    "id": "madden-2026",
@@ -2556,7 +2823,10 @@
    "tmdbId": 1131943,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/iNKyRudHcd2oXV5eaWE0LbixkX3.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/iNKyRudHcd2oXV5eaWE0LbixkX3.jpg",
+   "imdb": 5.5,
+   "imdbVotes": "11K",
+   "ratingSource": "https://www.justwatch.com/in/movie/madden"
   },
   {
    "id": "campus-diaries-season-2-2026",
@@ -2598,7 +2868,10 @@
    "tmdbId": 1720201,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/dNLoaglvhEYvDGSXnn1mBvE7PVG.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/xM8N87uAydIe9CelsN1TMDgPJfM.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/xM8N87uAydIe9CelsN1TMDgPJfM.jpg",
+   "imdb": 5.9,
+   "imdbVotes": "11K",
+   "ratingSource": "https://www.justwatch.com/in/movie/dulhaniya-le-aaeegi"
   },
   {
    "id": "the-odyssey-2026",
@@ -2619,8 +2892,8 @@
    "director": "Christopher Nolan",
    "synopsis": "Christopher Nolan's adaptation of Homer's epic follows Odysseus on his long, perilous voyage home after the Trojan War.",
    "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-16-to-22-2026-the-vvaan-dhindora-2-cult-and-more-movies-web-series-to-watch",
-   "imdb": 8.4,
-   "imdbVotes": "535K",
+   "imdb": 8.3,
+   "imdbVotes": "637K",
    "ratingSource": "https://www.justwatch.com/in/movie/the-odyssey-2026",
    "reception": "Positive",
    "criticScore": "Rotten Tomatoes 94%",
@@ -2665,7 +2938,7 @@
    "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-16-to-22-2026-the-vvaan-dhindora-2-cult-and-more-movies-web-series-to-watch",
    "reception": "Mixed",
    "criticScore": "Filmibeat 3/5",
-   "ratingSource": "https://www.hollywoodreporterindia.com/reviews/theatrical/premada-oorali-movie-review-a-small-minded-small-town-drama",
+   "ratingSource": "https://www.justwatch.com/in/movie/premada-oorali",
    "boxOffice": "₹139.69 cr worldwide (56 days), sleeper hit",
    "money": "INR",
    "grossAmt": 139.69,
@@ -2673,7 +2946,9 @@
    "tmdbId": 1735270,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/wJsUmiwuZ9eKnOiYLAVk8THFk7i.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/r22LSVD46wOY3rkavnM4gWc3sz2.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/r22LSVD46wOY3rkavnM4gWc3sz2.jpg",
+   "imdb": 7.1,
+   "imdbVotes": "2.6K"
   },
   {
    "id": "queen-2026",
@@ -2740,9 +3015,9 @@
    "director": "Kunal Kemmu",
    "synopsis": "Two ordinary men get pulled into a chaotic spy mission run by a handler called Madam H.",
    "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-9-to-15-2026-jailer-2-daayra-ranabaali-on-netflix-prime-video-and-more",
-   "imdb": 7.1,
-   "imdbVotes": "1.5K",
-   "ratingSource": "https://www.justwatch.com/in/movie/vibe-2026-1",
+   "imdb": 6.5,
+   "imdbVotes": "4.4K",
+   "ratingSource": "https://www.justwatch.com/in/movie/vibe-2026",
    "reception": "Mixed",
    "criticScore": "Bollywood Hungama 3/5",
    "verdict": "Flop",
@@ -2787,8 +3062,8 @@
    ],
    "synopsis": "Vijay Deverakonda leads this large-scale period action drama from director Rahul Sankrityan.",
    "source": "https://www.outlookindia.com/art-entertainment/south-cinema/ranabaali-on-ott-where-to-watch-vijay-deverakonda-and-rashmika-mandannas-period-drama",
-   "imdb": 7.6,
-   "imdbVotes": "5.8K",
+   "imdb": 6.5,
+   "imdbVotes": "7.6K",
    "ratingSource": "https://www.justwatch.com/in/movie/ranabaali",
    "reception": "Mixed",
    "criticScore": "123telugu 2.75/5",
@@ -2849,9 +3124,9 @@
    "director": "Meghna Gulzar",
    "synopsis": "A crime thriller from Meghna Gulzar starring Kareena Kapoor Khan and Prithviraj Sukumaran.",
    "source": "https://www.sacnilk.com/news/new-ott-releases-this-week-november-9-to-15-2026-jailer-2-daayra-ranabaali-on-netflix-prime-video-and-more",
-   "imdb": 7.1,
-   "imdbVotes": "4.4K",
-   "ratingSource": "https://www.justwatch.com/in/movie/daayra",
+   "imdb": 7.3,
+   "imdbVotes": "13K",
+   "ratingSource": "https://www.justwatch.com/in/movie/daayra-2026",
    "reception": "Positive",
    "criticScore": "Bollywood Hungama 2.5/5",
    "verdict": "Flop",
@@ -2903,7 +3178,10 @@
    "tmdbId": 1772904,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/hN2I3bWNDorwrBaYzr4ocNFVDJP.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/z5LNU5zbxDDTlhEzhubUXPXgio.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/z5LNU5zbxDDTlhEzhubUXPXgio.jpg",
+   "imdb": 7.7,
+   "imdbVotes": "2.3K",
+   "ratingSource": "https://www.justwatch.com/in/movie/happy-journey-2026"
   },
   {
    "id": "parivarik-manuranjan-2026",
@@ -2928,7 +3206,10 @@
    "tmdbId": 1493572,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/2gKGkD0pN2Ss9LrHA6tv5hEjHOs.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/9j9DtcTGSSZJVrimys2emN5kVh3.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/9j9DtcTGSSZJVrimys2emN5kVh3.jpg",
+   "imdb": 6.6,
+   "imdbVotes": "1.7K",
+   "ratingSource": "https://www.justwatch.com/in/movie/parivarik-manuranjan-2026"
   },
   {
    "id": "pushpaka-vimanam-2026",
@@ -2985,9 +3266,9 @@
    ],
    "synopsis": "Retired jailer Tiger Muthuvel Pandian goes undercover as a driver to bring down an international idol-smuggling racket that threatens his family.",
    "source": "https://www.outlookindia.com/art-entertainment/south-cinema/rajinikanth-jailer-2-ott-release-date-out",
-   "imdb": 8,
-   "imdbVotes": "7.5K",
-   "ratingSource": "https://www.sacnilk.com/big-release/Jailer_2_2026",
+   "imdb": 7.6,
+   "imdbVotes": "25K",
+   "ratingSource": "https://www.justwatch.com/in/movie/jailer-2-2026",
    "reception": "Mixed",
    "criticScore": "Sacnilk critic tally: 3 positive, 5 mixed, 0 negative",
    "boxOffice": "₹830.30 cr worldwide (Day 29, Sacnilk)",
@@ -3042,8 +3323,8 @@
    "director": "David Ayer",
    "synopsis": "A special forces officer and his combat dog must survive the wilderness after a plane crash.",
    "source": "https://www.flickonclick.com/new-ott-releases-november-9-15/",
-   "imdb": 7.1,
-   "imdbVotes": "47K",
+   "imdb": 7.0,
+   "imdbVotes": "83K",
    "ratingSource": "https://www.justwatch.com/in/movie/heart-of-the-beast",
    "tmdbId": 1263337,
    "tmdbType": "movie",
@@ -3070,7 +3351,7 @@
    "synopsis": "A visually impaired man faces a killer in this Hindi remake of the Malayalam film Oppam.",
    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/new-ott-releases-this-week-november-2-8-im-game-haiwaan-dilwali-diwali-and-more",
    "imdb": 4.3,
-   "imdbVotes": "710",
+   "imdbVotes": "755",
    "ratingSource": "https://www.justwatch.com/in/movie/haiwaan-2026",
    "reception": "Negative",
    "criticScore": "Bollywood Hungama 2.5/5",
@@ -3114,7 +3395,10 @@
    "tmdbId": 1555215,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/ftvZc6tUyorOGcjLfPrttgiAUVJ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/gBMlUDuMNBQ9xfp5bGT90jqqToX.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/gBMlUDuMNBQ9xfp5bGT90jqqToX.jpg",
+   "imdb": 8.4,
+   "imdbVotes": "1.6K",
+   "ratingSource": "https://www.justwatch.com/in/movie/baa-baa-black-sheep"
   },
   {
    "id": "last-man-in-tower-2026",
@@ -3168,8 +3452,8 @@
    ],
    "synopsis": "Dulquer Salmaan plays Dan in an action thriller with a fantasy twist set around a sports-betting world.",
    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/malayalam-ott-releases-this-week-november-2-8-kunjumalakha-im-game-icu-until-last-breath-meesaya-murukku-2-manorama-max-jiohotstar-sun-nxt-sonyliv",
-   "imdb": 6,
-   "imdbVotes": "5K",
+   "imdb": 5.9,
+   "imdbVotes": "6.1K",
    "ratingSource": "https://www.justwatch.com/in/movie/im-game",
    "reception": "Mixed",
    "boxOffice": "~₹48 cr worldwide",
@@ -3237,7 +3521,10 @@
    "tmdbId": 1810711,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/cV31QO65DA6mk4Hd6S7QncVq85T.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/jjq0mxPwmyYVGgpIze98WLRoODI.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/jjq0mxPwmyYVGgpIze98WLRoODI.jpg",
+   "imdb": 5.9,
+   "imdbVotes": "515",
+   "ratingSource": "https://www.justwatch.com/in/movie/dilwali-diwali"
   },
   {
    "id": "balu-geetha-2026",
@@ -3288,7 +3575,10 @@
    "tmdbId": 1642850,
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/pOvjcDHftVa6SJk2DmAm1cD0YOb.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w780/epZxybfKydZxLNqCHZRpjenAkDS.jpg"
+   "backdrop": "https://image.tmdb.org/t/p/w780/epZxybfKydZxLNqCHZRpjenAkDS.jpg",
+   "imdb": 2.3,
+   "imdbVotes": "489",
+   "ratingSource": "https://www.justwatch.com/in/movie/bhai-tera-star-hai"
   },
   {
    "id": "blind-game-2026",
@@ -3343,7 +3633,10 @@
    "poster": "https://image.tmdb.org/t/p/w500/gwyOrA2t78PT5xrayNRvqZisTpZ.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/tQEWJC6Mnjlltjwgpv8s0BgPOdF.jpg",
    "tupaki": 2.5,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9165"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9165",
+   "imdb": 5.4,
+   "imdbVotes": "1.8K",
+   "ratingSource": "https://www.justwatch.com/in/movie/anakapalli"
   },
   {
    "id": "minions-monsters-2026",
@@ -3403,9 +3696,9 @@
    ],
    "synopsis": "A struggling theatre owner keeps his cinema afloat by screening revolutionary films.",
    "source": "https://www.gulte.com/news/438809/ott-movies-web-series-this-week-26th-oct-01st-nov",
-   "imdb": 9.1,
-   "imdbVotes": "1.6K",
-   "ratingSource": "https://www.justwatch.com/us/movie/comrade-kalyan",
+   "imdb": 7.3,
+   "imdbVotes": "2K",
+   "ratingSource": "https://www.justwatch.com/in/movie/comrade-kalyan-2026",
    "reception": "Positive",
    "criticScore": "123telugu 3/5",
    "boxOffice": "₹19.7 cr worldwide",
@@ -3464,7 +3757,10 @@
    "backdrop": "https://image.tmdb.org/t/p/w780/iWVgNbAB4fCqzOPJXNLOZP4zfbK.jpg",
    "ottDate": "2026-10-30",
    "tupaki": 2.25,
-   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9153"
+   "tupakiSource": "https://www.tupaki.com/movies-reviews/content-9153",
+   "imdb": 5.7,
+   "imdbVotes": "978",
+   "ratingSource": "https://www.justwatch.com/in/movie/dont-trouble-the-trouble-2026"
   },
   {
    "id": "sub-inspector-yugandhar-2026",
@@ -3585,8 +3881,8 @@
    ],
    "synopsis": "The Mirzapur crime saga continues as a feature film with a new storyline.",
    "source": "https://www.aboutamazon.in/news/entertainment/mirzapur-the-film-prime-video",
-   "imdb": 7.6,
-   "imdbVotes": "7.5K",
+   "imdb": 7.1,
+   "imdbVotes": "12K",
    "ratingSource": "https://www.justwatch.com/in/movie/mirzapur-the-movie",
    "reception": "Positive",
    "criticScore": "Bollywood Hungama 4/5",
@@ -3721,7 +4017,7 @@
    "synopsis": "In 1980s Madras, a feared local rowdy gets accidentally locked in a bathroom by a schoolboy, who secretly keeps him fed for days before seeking help.",
    "source": "https://www.dtnext.in/entertainment/ott/vijay-sethupathis-baththa-to-premiere-on-october-29",
    "imdb": 8.5,
-   "imdbVotes": "13K",
+   "imdbVotes": "17K",
    "ratingSource": "https://www.justwatch.com/in/movie/baththa",
    "reception": "Positive",
    "boxOffice": "₹35 cr+ (reported)",
@@ -3775,8 +4071,8 @@
    "tmdbType": "movie",
    "poster": "https://image.tmdb.org/t/p/w500/cEPqJ2HboM9KBj4CtVJFeCFojae.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
-   "imdb": 6.0,
-   "imdbVotes": "1.1K",
+   "imdb": 5.9,
+   "imdbVotes": "3.3K",
    "ratingSource": "https://www.justwatch.com/in/movie/gajab-raat"
   },
   {
@@ -3801,8 +4097,8 @@
    "tmdbType": "tv",
    "poster": "https://image.tmdb.org/t/p/w500/z6WSxbaMdFQ9OLeHihaPJyVND4D.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w780/ndO5LTzLPYqh8o65VLF8oReIewE.jpg",
-   "imdb": 7.5,
-   "imdbVotes": "116",
+   "imdb": 7.4,
+   "imdbVotes": "463",
    "ratingSource": "https://www.justwatch.com/in/tv-show/chaar-yaar"
   },
   {
@@ -4022,8 +4318,8 @@
    "cast": "Rajesh Kumar, Adrija Sinha, Saumya Uniyal, Tulika Banerjee",
    "synopsis": "In Lucknow, a single father panics when his studious teenage daughter decides she wants to lose her virginity.",
    "source": "https://www.hollywoodreporterindia.com/reviews/streaming/matargashti-series-review-a-warm-and-watchable-father-daughter-comedy",
-   "imdb": 7.2,
-   "imdbVotes": "480",
+   "imdb": 7.3,
+   "imdbVotes": "1.2K",
    "ratingSource": "https://www.justwatch.com/in/tv-show/matargashti",
    "reception": "Positive",
    "tmdbId": 339474,
@@ -4136,7 +4432,7 @@
    "synopsis": "A widowed mother takes matters into her own hands against a volatile truck driver after her daughter is hurt in an accident.",
    "source": "https://www.esquireindia.co.in/entertainment/what-to-stream/malayalam-ott-releases-this-week-october-12-18-its-a-medical-miracle-kappi-squad-dc-aasha-adinaasam-vellapokkam-zee5-sonyliv-jiohotstar",
    "imdb": 6.5,
-   "imdbVotes": "3K",
+   "imdbVotes": "3.2K",
    "ratingSource": "https://www.justwatch.com/in/movie/aasha-2026",
    "reception": "Positive",
    "criticScore": "The Week 4/5",
